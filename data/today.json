@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T22:15:51.875483+09:00",
+  "generated_at": "2026-11-29T22:46:04.306367+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -38893,9 +38893,12 @@
             "reason": "単勝50-59%帯の実績的中率56.4%(n=2453) / 2連単20-24%帯の実績的中率29.0%(n=3064) / 3連単10-14%帯の実績的中率14.8%(n=2934) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 2,
+            "name": "後藤 正宗"
+          },
+          "actualCombo": "2-1-6"
         },
         {
           "number": 11,
@@ -48491,38 +48494,5 @@
       ]
     }
   ],
-  "course_stats_by_stadium": {
-    "19": {
-      "1": {
-        "win_rate": 0.621,
-        "is_fallback": false,
-        "sample_size": 477
-      },
-      "2": {
-        "win_rate": 0.103,
-        "is_fallback": false,
-        "sample_size": 477
-      },
-      "3": {
-        "win_rate": 0.124,
-        "is_fallback": false,
-        "sample_size": 477
-      },
-      "4": {
-        "win_rate": 0.075,
-        "is_fallback": false,
-        "sample_size": 477
-      },
-      "5": {
-        "win_rate": 0.046,
-        "is_fallback": false,
-        "sample_size": 477
-      },
-      "6": {
-        "win_rate": 0.032,
-        "is_fallback": false,
-        "sample_size": 475
-      }
-    }
-  }
+  "course_stats_by_stadium": {}
 }
