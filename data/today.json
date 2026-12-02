@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T22:19:32.192329+09:00",
+  "generated_at": "2026-12-02T22:49:56.970350+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -29764,9 +29764,12 @@
             "reason": "単勝70-79%帯の実績的中率76.5%(n=2040) / 2連単15-19%帯の実績的中率24.2%(n=3582) / 3連単5-9%帯の実績的中率10.1%(n=7341)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 4,
+            "name": "高倉 孝太"
+          },
+          "actualCombo": "4-5-1"
         },
         {
           "number": 11,
@@ -30013,9 +30016,12 @@
             "reason": "単勝50-59%帯の実績的中率56.9%(n=2507) / 2連単20-24%帯の実績的中率28.8%(n=3089) / 3連単10-14%帯の実績的中率15.6%(n=2966) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "吉村 正明"
+          },
+          "actualCombo": "1-4-3"
         },
         {
           "number": 12,
@@ -36331,38 +36337,5 @@
       ]
     }
   ],
-  "course_stats_by_stadium": {
-    "19": {
-      "1": {
-        "win_rate": 0.618,
-        "is_fallback": false,
-        "sample_size": 513
-      },
-      "2": {
-        "win_rate": 0.101,
-        "is_fallback": false,
-        "sample_size": 513
-      },
-      "3": {
-        "win_rate": 0.121,
-        "is_fallback": false,
-        "sample_size": 513
-      },
-      "4": {
-        "win_rate": 0.084,
-        "is_fallback": false,
-        "sample_size": 513
-      },
-      "5": {
-        "win_rate": 0.047,
-        "is_fallback": false,
-        "sample_size": 513
-      },
-      "6": {
-        "win_rate": 0.029,
-        "is_fallback": false,
-        "sample_size": 511
-      }
-    }
-  }
+  "course_stats_by_stadium": {}
 }
