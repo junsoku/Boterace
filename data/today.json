@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T21:49:24.585620+09:00",
+  "generated_at": "2026-12-02T22:19:32.192329+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -29512,9 +29512,12 @@
             "reason": "単勝60-69%帯の実績的中率67.4%(n=3389) / 2連単25-29%帯の実績的中率34.5%(n=1737) / 3連単10-14%帯の実績的中率15.3%(n=2682) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 3,
+            "name": "金田 大輔"
+          },
+          "actualCombo": "3-1-4"
         },
         {
           "number": 10,
@@ -30018,18 +30021,18 @@
           "number": 12,
           "close": "2026-12-02 22:45:00",
           "grade": "ippan",
-          "weather": null,
-          "windDirection": null,
-          "windSpeed": null,
-          "waveHeight": null,
-          "temperature": null,
-          "waterTemperature": null,
+          "weather": "晴",
+          "windDirection": "7",
+          "windSpeed": 2.0,
+          "waveHeight": 2.0,
+          "temperature": 14.0,
+          "waterTemperature": 15.0,
           "boats": [
             {
               "lane": 1,
               "name": "飛田 江己",
               "class": "A1",
-              "pct": 73,
+              "pct": 72,
               "natWin": 7.01,
               "localWin": 6.32,
               "natPlace": 49.59,
@@ -30053,13 +30056,13 @@
               "motor2r": 40.0,
               "flying": 0,
               "late": 0,
-              "mark": "○"
+              "mark": "▲"
             },
             {
               "lane": 3,
               "name": "佐藤 航",
               "class": "A1",
-              "pct": 9,
+              "pct": 10,
               "natWin": 6.45,
               "localWin": 6.19,
               "natPlace": 49.53,
@@ -30068,7 +30071,7 @@
               "motor2r": 25.78,
               "flying": 0,
               "late": 0,
-              "mark": "▲"
+              "mark": "○"
             },
             {
               "lane": 4,
@@ -30121,7 +30124,7 @@
               "lane": 1,
               "name": "飛田 江己",
               "class": "A1",
-              "pct": 73,
+              "pct": 72,
               "natWin": 7.01,
               "localWin": 6.32,
               "natPlace": 49.59,
@@ -30131,6 +30134,21 @@
               "flying": 0,
               "late": 0,
               "mark": "◎"
+            },
+            {
+              "lane": 3,
+              "name": "佐藤 航",
+              "class": "A1",
+              "pct": 10,
+              "natWin": 6.45,
+              "localWin": 6.19,
+              "natPlace": 49.53,
+              "localPlace": 40.74,
+              "exh": null,
+              "motor2r": 25.78,
+              "flying": 0,
+              "late": 0,
+              "mark": "○"
             },
             {
               "lane": 2,
@@ -30143,21 +30161,6 @@
               "localPlace": 17.86,
               "exh": null,
               "motor2r": 40.0,
-              "flying": 0,
-              "late": 0,
-              "mark": "○"
-            },
-            {
-              "lane": 3,
-              "name": "佐藤 航",
-              "class": "A1",
-              "pct": 9,
-              "natWin": 6.45,
-              "localWin": 6.19,
-              "natPlace": 49.53,
-              "localPlace": 40.74,
-              "exh": null,
-              "motor2r": 25.78,
               "flying": 0,
               "late": 0,
               "mark": "▲"
@@ -30210,42 +30213,42 @@
           ],
           "bets": [
             {
-              "combo": "1-2-3",
-              "prob": "12.3%"
-            },
-            {
               "combo": "1-3-2",
-              "prob": "12.3%"
+              "prob": "12.4%"
             },
             {
-              "combo": "1-2-5",
-              "prob": "6.9%"
+              "combo": "1-2-3",
+              "prob": "12.2%"
             },
             {
               "combo": "1-3-5",
-              "prob": "6.8%"
+              "prob": "7.0%"
+            },
+            {
+              "combo": "1-2-5",
+              "prob": "6.7%"
             }
           ],
           "exactaBets": [
             {
-              "combo": "1-2",
-              "prob": "24.3%"
+              "combo": "1-3",
+              "prob": "24.6%"
             },
             {
-              "combo": "1-3",
-              "prob": "24.2%"
+              "combo": "1-2",
+              "prob": "23.9%"
             }
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7647058823529411,
-            "sampleSize": 2040,
+            "hitRate": 0.7648211660950515,
+            "sampleSize": 2041,
             "bucket": "70-79%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.1557653405259609,
-            "sampleSize": 2966,
+            "hitRate": 0.1557128412537917,
+            "sampleSize": 2967,
             "bucket": "10-14%"
           },
           "exactaConfidence": {
@@ -30256,7 +30259,7 @@
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝70-79%帯の実績的中率76.5%(n=2040) / 2連単20-24%帯の実績的中率28.8%(n=3089) / 3連単10-14%帯の実績的中率15.6%(n=2966) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝70-79%帯の実績的中率76.5%(n=2041) / 2連単20-24%帯の実績的中率28.8%(n=3089) / 3連単10-14%帯の実績的中率15.6%(n=2967) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -36331,34 +36334,34 @@
   "course_stats_by_stadium": {
     "19": {
       "1": {
-        "win_rate": 0.619,
+        "win_rate": 0.618,
         "is_fallback": false,
-        "sample_size": 512
+        "sample_size": 513
       },
       "2": {
-        "win_rate": 0.102,
+        "win_rate": 0.101,
         "is_fallback": false,
-        "sample_size": 512
+        "sample_size": 513
       },
       "3": {
-        "win_rate": 0.119,
+        "win_rate": 0.121,
         "is_fallback": false,
-        "sample_size": 512
+        "sample_size": 513
       },
       "4": {
         "win_rate": 0.084,
         "is_fallback": false,
-        "sample_size": 512
+        "sample_size": 513
       },
       "5": {
         "win_rate": 0.047,
         "is_fallback": false,
-        "sample_size": 512
+        "sample_size": 513
       },
       "6": {
         "win_rate": 0.029,
         "is_fallback": false,
-        "sample_size": 510
+        "sample_size": 511
       }
     }
   }
