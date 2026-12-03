@@ -62,6 +62,64 @@ FEATURE_COLS = [
     "start_course",
 ]
 
+# レース内の相対値(同じレースの他艇と比べてどうか)。
+# LightGBMは1行=1艇しか見ないため、「展示タイム6.75」が速いか遅いかを他艇と比べて判断できない。
+# そこでレース内順位(_rank: 1=そのレースで一番良い)と、レース平均との差(_diff)を追加する。
+# 値: True=小さいほど良い(タイム・ST・平均着順) / False=大きいほど良い(勝率・級別など)
+REL_COLS = {
+    "national_win_rate": False,
+    "local_win_rate": False,
+    "motor_2連率": False,
+    "racer_class_rank": False,
+    "racer_recent_win_rate": False,
+    "exhibition_time": True,
+    "start_timing_preview": True,
+    "average_start_timing": True,
+    "racer_recent_avg_order": True,
+}
+FEATURE_COLS += [f"{c}_{s}" for c in REL_COLS for s in ("rank", "diff")]
+
+
+def add_relative_features(df: pd.DataFrame) -> pd.DataFrame:
+    """race_idごとに相対値の列を追加する。export_today.py(当日予想)でも同じ関数を呼ぶこと。
+    学習時と予想時で特徴量が食い違うと、予想が壊れる。
+    欠損(展示前など)の艇は「順位3.5・差0」=中立の値にする。学習側・予想側どちらもこの関数で
+    埋めるため、補完値が両者で必ず一致する(別々に補完すると、展示前の6艇が全員「展示1位」扱いに
+    なるといったズレが起きる)。"""
+    for col, smaller_is_better in REL_COLS.items():
+        if col not in df.columns:
+            continue
+        g = df.groupby("race_id")[col]
+        df[f"{col}_rank"] = g.rank(method="min", ascending=smaller_is_better).fillna(3.5)
+        df[f"{col}_diff"] = (df[col] - g.transform("mean")).fillna(0.0)
+    return df
+
+
+def relative_features_one_race(entries: list) -> list:
+    """1レース分(6艇のdictのリスト)について、add_relative_featuresと全く同じ値を返す高速版。
+    予想時(export_today.predict_with_model)は1レースずつ呼ばれ、confidence.pyの過去90日分の
+    再予想では数万回呼ばれるため、pandasのgroupbyだと遅すぎる(1レース約13ms)。
+    戻り値: 各艇ごとの {"<col>_rank": .., "<col>_diff": ..} のリスト(entriesと同じ並び)。
+    entriesの値は補完前の生の値(欠損はNone)を渡すこと。"""
+    out = [{} for _ in entries]
+    for col, smaller_is_better in REL_COLS.items():
+        vals = []
+        for e in entries:
+            v = e.get(col)
+            vals.append(None if v is None or v != v else float(v))  # v != v はNaN判定
+        valid = [v for v in vals if v is not None]
+        mean = sum(valid) / len(valid) if valid else None
+        for i, v in enumerate(vals):
+            if v is None:
+                out[i][f"{col}_rank"] = 3.5
+                out[i][f"{col}_diff"] = 0.0
+                continue
+            # rank(method="min")と同じ: 自分より良い値の数+1(同値は同順位)
+            better = sum(1 for w in valid if (w < v if smaller_is_better else w > v))
+            out[i][f"{col}_rank"] = float(better + 1)
+            out[i][f"{col}_diff"] = v - mean
+    return out
+
 
 def build_features(conn: sqlite3.Connection) -> tuple[pd.DataFrame, list]:
     query = """
@@ -139,6 +197,9 @@ def build_features(conn: sqlite3.Connection) -> tuple[pd.DataFrame, list]:
 
     # 級別(文字列)を序列の数値に変換。未知の値/欠損は後段の中央値補完に任せる。
     df["racer_class_rank"] = df["racer_class"].map(RACER_CLASS_RANK)
+
+    # レース内の相対値(中央値補完の前に計算する。補完後だと欠損艇が「平均的な艇」扱いになり順位が歪むため)
+    df = add_relative_features(df)
 
     # 欠損値は列の中央値で補完(学習を止めないための簡易対応。件数が増えたら要見直し)
     for col in FEATURE_COLS:

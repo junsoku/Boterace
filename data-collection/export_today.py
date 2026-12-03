@@ -66,6 +66,11 @@ FEATURE_COLS = [
     "start_course",
 ]
 
+# レース内の相対値(順位・平均との差)。計算ロジックは学習側と完全に同じにするため、
+# build_features.py の関数をそのまま使う(ここで別実装すると補完値などがズレる)。
+from build_features import REL_COLS, relative_features_one_race  # noqa: E402
+FEATURE_COLS += [f"{c}_{s}" for c in REL_COLS for s in ("rank", "diff")]
+
 # 特徴量の不一致(学習側と予測側で数・名前・順番がズレる)は、LightGBMの分かりにくいエラー
 # (「The number of features in data (25) is not the same as it was in training data (23)」等)
 # としてしか気付けず、原因調査に時間がかかる。起動時点で早期に、分かりやすいメッセージで検出する。
@@ -212,6 +217,18 @@ def predict_with_model(entries: list, course_stats: dict, model, race_context: d
             "racer_recent_win_rate": e.get("racer_recent_win_rate") if e.get("racer_recent_win_rate") is not None else (1/6),
             "start_course": e.get("start_course") if e.get("start_course") is not None else e.get("boat_number", 3),
         })
+    # 相対値は「補完前の生の値」から計算する(学習側と同じ)。上のrowsは欠損を固定値
+    # (展示タイム6.80等)で埋めているため、それを使うと展示前の6艇が全員同順位になってしまう。
+    raw = [
+        {
+            **{c: e.get(c) for c in REL_COLS if c != "racer_class_rank"},
+            "racer_class_rank": RACER_CLASS_RANK.get(e.get("racer_class")),
+        }
+        for e in entries
+    ]
+    for row, rel in zip(rows, relative_features_one_race(raw)):
+        row.update(rel)
+
     import pandas as pd
     X = pd.DataFrame(rows)[FEATURE_COLS]
     return list(model.predict(X))
