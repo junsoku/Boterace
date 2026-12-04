@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T22:08:41.033798+09:00",
+  "generated_at": "2026-12-04T22:39:54.450633+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -23738,9 +23738,12 @@
             "reason": "単勝50-59%帯の実績的中率65.2%(n=5375) / 2連単20-24%帯の実績的中率34.4%(n=2534) / 3連単5-9%帯の実績的中率11.4%(n=8785) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 5,
+            "name": "北中 元樹"
+          },
+          "actualCombo": "5-2-3"
         },
         {
           "number": 11,
@@ -23995,18 +23998,18 @@
           "number": 12,
           "close": "2026-12-04 22:45:00",
           "grade": "ippan",
-          "weather": null,
-          "windDirection": null,
-          "windSpeed": null,
-          "waveHeight": null,
-          "temperature": null,
-          "waterTemperature": null,
+          "weather": "晴",
+          "windDirection": "7",
+          "windSpeed": 2.0,
+          "waveHeight": 2.0,
+          "temperature": 10.0,
+          "waterTemperature": 15.0,
           "boats": [
             {
               "lane": 1,
               "name": "室田 泰史",
               "class": "A2",
-              "pct": 48,
+              "pct": 49,
               "natWin": 5.24,
               "localWin": 6.73,
               "natPlace": 31.62,
@@ -24021,7 +24024,7 @@
               "lane": 2,
               "name": "石川 真二",
               "class": "A1",
-              "pct": 19,
+              "pct": 18,
               "natWin": 7.12,
               "localWin": 6.54,
               "natPlace": 57.5,
@@ -24098,7 +24101,7 @@
               "lane": 1,
               "name": "室田 泰史",
               "class": "A2",
-              "pct": 48,
+              "pct": 49,
               "natWin": 5.24,
               "localWin": 6.73,
               "natPlace": 31.62,
@@ -24113,7 +24116,7 @@
               "lane": 2,
               "name": "石川 真二",
               "class": "A1",
-              "pct": 19,
+              "pct": 18,
               "natWin": 7.12,
               "localWin": 6.54,
               "natPlace": 57.5,
@@ -24192,11 +24195,11 @@
             },
             {
               "combo": "1-5-2",
-              "prob": "5.7%"
+              "prob": "5.8%"
             },
             {
               "combo": "1-2-4",
-              "prob": "4.4%"
+              "prob": "4.3%"
             },
             {
               "combo": "2-1-5",
@@ -24210,7 +24213,7 @@
             },
             {
               "combo": "1-5",
-              "prob": "11.9%"
+              "prob": "12.0%"
             }
           ],
           "confidence": {
@@ -24221,8 +24224,8 @@
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.11381743683132256,
-            "sampleSize": 8786,
+            "hitRate": 0.11380448389666553,
+            "sampleSize": 8787,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
@@ -24233,7 +24236,7 @@
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝40-49%帯の実績的中率51.2%(n=2271) / 2連単15-19%帯の実績的中率25.8%(n=5452) / 3連単5-9%帯の実績的中率11.4%(n=8786)",
+            "reason": "単勝40-49%帯の実績的中率51.2%(n=2271) / 2連単15-19%帯の実績的中率25.8%(n=5452) / 3連単5-9%帯の実績的中率11.4%(n=8787)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -39401,34 +39404,34 @@
   "course_stats_by_stadium": {
     "19": {
       "1": {
-        "win_rate": 0.616,
+        "win_rate": 0.615,
         "is_fallback": false,
-        "sample_size": 537
+        "sample_size": 538
       },
       "2": {
         "win_rate": 0.104,
         "is_fallback": false,
-        "sample_size": 537
+        "sample_size": 538
       },
       "3": {
         "win_rate": 0.121,
         "is_fallback": false,
-        "sample_size": 537
+        "sample_size": 538
       },
       "4": {
         "win_rate": 0.082,
         "is_fallback": false,
-        "sample_size": 537
+        "sample_size": 538
       },
       "5": {
-        "win_rate": 0.048,
+        "win_rate": 0.05,
         "is_fallback": false,
-        "sample_size": 537
+        "sample_size": 538
       },
       "6": {
         "win_rate": 0.028,
         "is_fallback": false,
-        "sample_size": 535
+        "sample_size": 536
       }
     }
   }
