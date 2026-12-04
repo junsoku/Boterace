@@ -286,16 +286,43 @@
     border-color:var(--accent);
     color:#fff;
   }
+  .stake-stepper{
+    display:flex;
+    align-items:center;
+    border:1px solid var(--line);
+    border-radius:8px;
+    overflow:hidden;
+    background:#fff;
+  }
+  .stake-step-btn{
+    width:32px;
+    height:30px;
+    font-size:16px;
+    font-weight:700;
+    line-height:1;
+    border:none;
+    background:#F5F7F6;
+    color:var(--navy);
+    font-family:inherit;
+    -webkit-tap-highlight-color:transparent;
+    touch-action:manipulation; /* 連打してもダブルタップズームにならないようにする */
+  }
+  .stake-step-btn:active{ background:#E4E8E7; }
+  .stake-step-btn:disabled{ color:#B8C2C6; }
   .bet-stake-input{
     width:52px;
-    font-size:11px;
-    padding:4px 4px;
-    border:1px solid var(--line);
-    border-radius:6px;
-    text-align:right;
+    height:30px;
+    font-size:12px;
+    padding:0 4px;
+    border:none;
+    border-left:1px solid var(--line);
+    border-right:1px solid var(--line);
+    text-align:center;
     font-family:inherit;
     -moz-appearance:textfield;
   }
+  .bet-stake-input::-webkit-outer-spin-button,
+  .bet-stake-input::-webkit-inner-spin-button{ -webkit-appearance:none; margin:0; }
   .mybets-summary{
     margin-top:8px;
     padding:8px 12px;
@@ -726,7 +753,7 @@ function toggleMyBet(betType, combo, prob){
     records.splice(idx, 1); // 既に記録済みなら取り消す
   }else{
     const stakeInput = document.getElementById(`stake_${id}`);
-    const stake = stakeInput ? (parseInt(stakeInput.value, 10) || 100) : 100;
+    const stake = normalizeStake(stakeInput ? stakeInput.value : STAKE_UNIT);
     records.push({
       id, date: CURRENT_RACE.date, stadium: CURRENT_RACE.stadium,
       raceNumber: CURRENT_RACE.raceNumber, betType, combo, prob: prob || null,
@@ -738,14 +765,37 @@ function toggleMyBet(betType, combo, prob){
   renderExactaBets();
 }
 
+// 購入金額は100円単位・最低100円にそろえる(舟券は100円単位でしか買えないため)
+const STAKE_UNIT = 100;
+function normalizeStake(value){
+  const n = parseInt(value, 10);
+  if (!n || n < STAKE_UNIT) return STAKE_UNIT;
+  return Math.round(n / STAKE_UNIT) * STAKE_UNIT;
+}
+
 function updateMyBetStake(betType, combo){
   const id = myBetRecordId(betType, combo);
+  const stakeInput = document.getElementById(`stake_${id}`);
+  const stake = normalizeStake(stakeInput ? stakeInput.value : STAKE_UNIT);
+  if (stakeInput){
+    stakeInput.value = stake; // 手入力の端数(150円など)を100円単位に丸めて表示し直す
+    const minusBtn = document.getElementById(`stakeMinus_${id}`);
+    if (minusBtn) minusBtn.disabled = stake <= STAKE_UNIT;
+  }
   const records = loadMyBets();
   const rec = records.find(r => r.id === id);
-  if (!rec) return; // まだ購入登録していない場合は何もしない
-  const stakeInput = document.getElementById(`stake_${id}`);
-  rec.stake = stakeInput ? (parseInt(stakeInput.value, 10) || 100) : 100;
+  if (!rec) return; // まだ購入登録していない場合は保存しない(表示だけ変える)
+  rec.stake = stake;
   saveMyBets(records);
+}
+
+// −/＋ボタン: 100円ずつ増減する
+function stepMyBetStake(betType, combo, delta){
+  const id = myBetRecordId(betType, combo);
+  const stakeInput = document.getElementById(`stake_${id}`);
+  if (!stakeInput) return;
+  stakeInput.value = Math.max(STAKE_UNIT, normalizeStake(stakeInput.value) + delta);
+  updateMyBetStake(betType, combo);
 }
 
 function renderBetRow(b, betType){
@@ -760,9 +810,16 @@ function renderBetRow(b, betType){
         <div class="bet-prob">的中確率 ${escapeHtml(b.prob)}</div>
       </div>
       <div class="bet-buy-controls">
-        <input type="number" inputmode="numeric" class="bet-stake-input" id="stake_${id}"
-               value="${stakeVal}" min="100" step="100"
-               onchange="updateMyBetStake('${betType}', '${b.combo}')">
+        <div class="stake-stepper">
+          <button type="button" class="stake-step-btn" id="stakeMinus_${id}" aria-label="100円減らす"
+                  ${stakeVal <= STAKE_UNIT ? "disabled" : ""}
+                  onclick="stepMyBetStake('${betType}', '${b.combo}', -STAKE_UNIT)">−</button>
+          <input type="number" inputmode="numeric" class="bet-stake-input" id="stake_${id}"
+                 value="${stakeVal}" min="100" step="100" aria-label="購入金額(円)"
+                 onchange="updateMyBetStake('${betType}', '${b.combo}')">
+          <button type="button" class="stake-step-btn" aria-label="100円増やす"
+                  onclick="stepMyBetStake('${betType}', '${b.combo}', STAKE_UNIT)">＋</button>
+        </div>
         <button type="button" class="bet-buy-btn ${isBought ? "active" : ""}"
                 onclick="toggleMyBet('${betType}', '${b.combo}', '${b.prob}')">
           ${isBought ? "✓ 購入済" : "購入した"}
