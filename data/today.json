@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T20:58:30.784837+09:00",
+  "generated_at": "2026-12-05T21:29:46.000178+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -26265,9 +26265,12 @@
             "reason": "単勝40-49%帯の実績的中率50.8%(n=1800) / 2連単20-24%帯の実績的中率28.7%(n=3819) / 3連単10-14%帯の実績的中率15.9%(n=2361)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "栗原 直也"
+          },
+          "actualCombo": "1-2-4"
         },
         {
           "number": 9,
@@ -26522,12 +26525,12 @@
           "number": 10,
           "close": "2026-12-05 21:51:00",
           "grade": "ippan",
-          "weather": null,
-          "windDirection": null,
+          "weather": "曇り",
+          "windDirection": "17",
           "windSpeed": null,
-          "waveHeight": null,
-          "temperature": null,
-          "waterTemperature": null,
+          "waveHeight": 1.0,
+          "temperature": 17.0,
+          "waterTemperature": 15.0,
           "boats": [
             {
               "lane": 1,
@@ -26742,8 +26745,8 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.71875,
-            "sampleSize": 4256,
+            "hitRate": 0.718816067653277,
+            "sampleSize": 4257,
             "bucket": "60-69%"
           },
           "betConfidence": {
@@ -26754,13 +26757,13 @@
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28724797067295105,
-            "sampleSize": 3819,
+            "hitRate": 0.28717277486910997,
+            "sampleSize": 3820,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率71.9%(n=4256) / 2連単20-24%帯の実績的中率28.7%(n=3819) / 3連単5-9%帯の実績的中率10.9%(n=8405)",
+            "reason": "単勝60-69%帯の実績的中率71.9%(n=4257) / 2連単20-24%帯の実績的中率28.7%(n=3820) / 3連単5-9%帯の実績的中率10.9%(n=8405)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -42413,9 +42416,12 @@
             "reason": "単勝70-79%帯の実績的中率83.3%(n=448) / 2連単25-29%帯の実績的中率36.1%(n=1583) / 3連単5-9%帯の実績的中率10.9%(n=8401)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "馬袋 義則"
+          },
+          "actualCombo": "1-3-4"
         }
       ]
     }
@@ -42423,34 +42429,34 @@
   "course_stats_by_stadium": {
     "19": {
       "1": {
-        "win_rate": 0.612,
+        "win_rate": 0.613,
         "is_fallback": false,
-        "sample_size": 547
+        "sample_size": 548
       },
       "2": {
         "win_rate": 0.108,
         "is_fallback": false,
-        "sample_size": 547
+        "sample_size": 548
       },
       "3": {
         "win_rate": 0.119,
         "is_fallback": false,
-        "sample_size": 547
+        "sample_size": 548
       },
       "4": {
         "win_rate": 0.082,
         "is_fallback": false,
-        "sample_size": 547
+        "sample_size": 548
       },
       "5": {
         "win_rate": 0.051,
         "is_fallback": false,
-        "sample_size": 547
+        "sample_size": 548
       },
       "6": {
-        "win_rate": 0.028,
+        "win_rate": 0.027,
         "is_fallback": false,
-        "sample_size": 545
+        "sample_size": 546
       }
     }
   }
