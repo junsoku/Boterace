@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T22:31:39.020177+09:00",
+  "generated_at": "2026-12-05T23:01:49.752749+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -27021,9 +27021,12 @@
             "reason": "単勝50-59%帯の実績的中率58.8%(n=3509) / 2連単15-19%帯の実績的中率24.1%(n=3944) / 3連単5-9%帯の実績的中率10.9%(n=8406)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 2,
+            "name": "飛田 江己"
+          },
+          "actualCombo": "2-3-1"
         },
         {
           "number": 12,
@@ -42432,38 +42435,5 @@
       ]
     }
   ],
-  "course_stats_by_stadium": {
-    "19": {
-      "1": {
-        "win_rate": 0.611,
-        "is_fallback": false,
-        "sample_size": 550
-      },
-      "2": {
-        "win_rate": 0.107,
-        "is_fallback": false,
-        "sample_size": 550
-      },
-      "3": {
-        "win_rate": 0.12,
-        "is_fallback": false,
-        "sample_size": 550
-      },
-      "4": {
-        "win_rate": 0.082,
-        "is_fallback": false,
-        "sample_size": 550
-      },
-      "5": {
-        "win_rate": 0.053,
-        "is_fallback": false,
-        "sample_size": 550
-      },
-      "6": {
-        "win_rate": 0.027,
-        "is_fallback": false,
-        "sample_size": 548
-      }
-    }
-  }
+  "course_stats_by_stadium": {}
 }
