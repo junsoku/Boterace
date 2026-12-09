@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T20:27:30.217173+09:00",
+  "generated_at": "2026-12-09T20:58:52.658592+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -8835,9 +8835,12 @@
             "reason": "単勝50-59%帯の実績的中率59.5%(n=3789) / 2連単20-24%帯の実績的中率29.3%(n=3801) / 3連単5-9%帯の実績的中率10.6%(n=8637)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "吉田 拡郎"
+          },
+          "actualCombo": "1-5-2"
         },
         {
           "number": 12,
@@ -24236,9 +24239,12 @@
             "reason": "単勝30-39%帯の実績的中率49.0%(n=2257) / 2連単10-14%帯の実績的中率20.6%(n=2555) / 3連単5-9%帯の実績的中率10.6%(n=8640)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 3,
+            "name": "古賀 繁輝"
+          },
+          "actualCombo": "3-2-5"
         }
       ]
     },
@@ -27264,9 +27270,12 @@
             "reason": "単勝60-69%帯の実績的中率72.7%(n=4071) / 2連単15-19%帯の実績的中率24.1%(n=4178) / 3連単5-9%帯の実績的中率10.6%(n=8640) / 荒れ水面のため1段階格下げ",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "和田 拓也"
+          },
+          "actualCombo": "1-3-6"
         }
       ]
     },
@@ -30302,102 +30311,5 @@
       ]
     }
   ],
-  "course_stats_by_stadium": {
-    "7": {
-      "1": {
-        "win_rate": 0.616,
-        "is_fallback": false,
-        "sample_size": 526
-      },
-      "2": {
-        "win_rate": 0.108,
-        "is_fallback": false,
-        "sample_size": 526
-      },
-      "3": {
-        "win_rate": 0.133,
-        "is_fallback": false,
-        "sample_size": 526
-      },
-      "4": {
-        "win_rate": 0.082,
-        "is_fallback": false,
-        "sample_size": 526
-      },
-      "5": {
-        "win_rate": 0.049,
-        "is_fallback": false,
-        "sample_size": 526
-      },
-      "6": {
-        "win_rate": 0.012,
-        "is_fallback": false,
-        "sample_size": 520
-      }
-    },
-    "15": {
-      "1": {
-        "win_rate": 0.543,
-        "is_fallback": false,
-        "sample_size": 529
-      },
-      "2": {
-        "win_rate": 0.138,
-        "is_fallback": false,
-        "sample_size": 529
-      },
-      "3": {
-        "win_rate": 0.11,
-        "is_fallback": false,
-        "sample_size": 529
-      },
-      "4": {
-        "win_rate": 0.117,
-        "is_fallback": false,
-        "sample_size": 529
-      },
-      "5": {
-        "win_rate": 0.076,
-        "is_fallback": false,
-        "sample_size": 529
-      },
-      "6": {
-        "win_rate": 0.017,
-        "is_fallback": false,
-        "sample_size": 521
-      }
-    },
-    "19": {
-      "1": {
-        "win_rate": 0.602,
-        "is_fallback": false,
-        "sample_size": 575
-      },
-      "2": {
-        "win_rate": 0.115,
-        "is_fallback": false,
-        "sample_size": 575
-      },
-      "3": {
-        "win_rate": 0.12,
-        "is_fallback": false,
-        "sample_size": 575
-      },
-      "4": {
-        "win_rate": 0.08,
-        "is_fallback": false,
-        "sample_size": 575
-      },
-      "5": {
-        "win_rate": 0.057,
-        "is_fallback": false,
-        "sample_size": 575
-      },
-      "6": {
-        "win_rate": 0.026,
-        "is_fallback": false,
-        "sample_size": 573
-      }
-    }
-  }
+  "course_stats_by_stadium": {}
 }
