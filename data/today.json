@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T20:15:30.850163+09:00",
+  "generated_at": "2026-12-16T20:47:09.669695+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -21211,9 +21211,12 @@
             "reason": "単勝60-69%帯の実績的中率74.1%(n=3878) / 2連単20-24%帯の実績的中率31.3%(n=3611) / 3連単5-9%帯の実績的中率10.9%(n=8911)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "秦 英悟"
+          },
+          "actualCombo": "1-3-4"
         }
       ]
     },
@@ -42170,9 +42173,12 @@
             "reason": "単勝50-59%帯の実績的中率61.0%(n=3976) / 2連単15-19%帯の実績的中率24.0%(n=4541) / 3連単5-9%帯の実績的中率10.9%(n=8908)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "吉田 拡郎"
+          },
+          "actualCombo": "1-3-2"
         },
         {
           "number": 12,
@@ -42426,102 +42432,5 @@
       ]
     }
   ],
-  "course_stats_by_stadium": {
-    "12": {
-      "1": {
-        "win_rate": 0.599,
-        "is_fallback": false,
-        "sample_size": 611
-      },
-      "2": {
-        "win_rate": 0.134,
-        "is_fallback": false,
-        "sample_size": 611
-      },
-      "3": {
-        "win_rate": 0.118,
-        "is_fallback": false,
-        "sample_size": 611
-      },
-      "4": {
-        "win_rate": 0.077,
-        "is_fallback": false,
-        "sample_size": 611
-      },
-      "5": {
-        "win_rate": 0.057,
-        "is_fallback": false,
-        "sample_size": 611
-      },
-      "6": {
-        "win_rate": 0.015,
-        "is_fallback": false,
-        "sample_size": 606
-      }
-    },
-    "15": {
-      "1": {
-        "win_rate": 0.542,
-        "is_fallback": false,
-        "sample_size": 577
-      },
-      "2": {
-        "win_rate": 0.137,
-        "is_fallback": false,
-        "sample_size": 577
-      },
-      "3": {
-        "win_rate": 0.111,
-        "is_fallback": false,
-        "sample_size": 577
-      },
-      "4": {
-        "win_rate": 0.121,
-        "is_fallback": false,
-        "sample_size": 577
-      },
-      "5": {
-        "win_rate": 0.073,
-        "is_fallback": false,
-        "sample_size": 577
-      },
-      "6": {
-        "win_rate": 0.016,
-        "is_fallback": false,
-        "sample_size": 569
-      }
-    },
-    "24": {
-      "1": {
-        "win_rate": 0.653,
-        "is_fallback": false,
-        "sample_size": 691
-      },
-      "2": {
-        "win_rate": 0.13,
-        "is_fallback": false,
-        "sample_size": 691
-      },
-      "3": {
-        "win_rate": 0.104,
-        "is_fallback": false,
-        "sample_size": 691
-      },
-      "4": {
-        "win_rate": 0.068,
-        "is_fallback": false,
-        "sample_size": 691
-      },
-      "5": {
-        "win_rate": 0.038,
-        "is_fallback": false,
-        "sample_size": 691
-      },
-      "6": {
-        "win_rate": 0.007,
-        "is_fallback": false,
-        "sample_size": 687
-      }
-    }
-  }
+  "course_stats_by_stadium": {}
 }
