@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T11:05:48.113559+09:00",
+  "generated_at": "2026-12-19T11:37:38.435760+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -253,9 +253,12 @@
             "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "中村 尊"
+          },
+          "actualCombo": "1-2-5"
         },
         {
           "number": 2,
@@ -510,12 +513,12 @@
           "number": 3,
           "close": "2026-12-19 11:39:00",
           "grade": "G3b",
-          "weather": null,
-          "windDirection": null,
+          "weather": "曇り",
+          "windDirection": "17",
           "windSpeed": null,
           "waveHeight": null,
-          "temperature": null,
-          "waterTemperature": null,
+          "temperature": 10.0,
+          "waterTemperature": 10.0,
           "boats": [
             {
               "lane": 1,
@@ -703,15 +706,15 @@
           "bets": [
             {
               "combo": "1-4-2",
-              "prob": "2.6%"
-            },
-            {
-              "combo": "4-1-2",
               "prob": "2.5%"
             },
             {
-              "combo": "1-2-4",
+              "combo": "4-1-2",
               "prob": "2.4%"
+            },
+            {
+              "combo": "1-2-4",
+              "prob": "2.3%"
             },
             {
               "combo": "1-4-5",
@@ -721,7 +724,7 @@
           "exactaBets": [
             {
               "combo": "1-4",
-              "prob": "7.8%"
+              "prob": "7.7%"
             },
             {
               "combo": "4-1",
@@ -730,14 +733,14 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.39883268482490275,
-            "sampleSize": 1028,
+            "hitRate": 0.39941690962099125,
+            "sampleSize": 1029,
             "bucket": "20-29%"
           },
           "betConfidence": {
             "isConfident": false,
-            "hitRate": 0.05575221238938053,
-            "sampleSize": 2260,
+            "hitRate": 0.05572755417956656,
+            "sampleSize": 2261,
             "bucket": "0-4%"
           },
           "exactaConfidence": {
@@ -748,7 +751,7 @@
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝20-29%帯の実績的中率39.9%(n=1028) / 2連単5-9%帯の実績的中率11.9%(n=1063) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
+            "reason": "単勝20-29%帯の実績的中率39.9%(n=1029) / 2連単5-9%帯の実績的中率11.9%(n=1063) / 3連単0-4%帯の実績的中率5.6%(n=2261)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -979,14 +982,14 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.39883268482490275,
-            "sampleSize": 1028,
+            "hitRate": 0.39941690962099125,
+            "sampleSize": 1029,
             "bucket": "20-29%"
           },
           "betConfidence": {
             "isConfident": false,
-            "hitRate": 0.05575221238938053,
-            "sampleSize": 2260,
+            "hitRate": 0.05572755417956656,
+            "sampleSize": 2261,
             "bucket": "0-4%"
           },
           "exactaConfidence": {
@@ -997,7 +1000,7 @@
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝20-29%帯の実績的中率39.9%(n=1028) / 2連単5-9%帯の実績的中率11.9%(n=1063) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
+            "reason": "単勝20-29%帯の実績的中率39.9%(n=1029) / 2連単5-9%帯の実績的中率11.9%(n=1063) / 3連単0-4%帯の実績的中率5.6%(n=2261)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -1234,19 +1237,19 @@
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -1477,25 +1480,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.39883268482490275,
-            "sampleSize": 1028,
+            "hitRate": 0.39941690962099125,
+            "sampleSize": 1029,
             "bucket": "20-29%"
           },
           "betConfidence": {
             "isConfident": false,
-            "hitRate": 0.05575221238938053,
-            "sampleSize": 2260,
+            "hitRate": 0.05572755417956656,
+            "sampleSize": 2261,
             "bucket": "0-4%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.1939524838012959,
-            "sampleSize": 2315,
+            "hitRate": 0.19421665947345707,
+            "sampleSize": 2317,
             "bucket": "10-14%"
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝20-29%帯の実績的中率39.9%(n=1028) / 2連単10-14%帯の実績的中率19.4%(n=2315) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
+            "reason": "単勝20-29%帯の実績的中率39.9%(n=1029) / 2連単10-14%帯の実績的中率19.4%(n=2317) / 3連単0-4%帯の実績的中率5.6%(n=2261)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -1726,25 +1729,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -1981,19 +1984,19 @@
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -2224,14 +2227,14 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.39883268482490275,
-            "sampleSize": 1028,
+            "hitRate": 0.39941690962099125,
+            "sampleSize": 1029,
             "bucket": "20-29%"
           },
           "betConfidence": {
             "isConfident": false,
-            "hitRate": 0.05575221238938053,
-            "sampleSize": 2260,
+            "hitRate": 0.05572755417956656,
+            "sampleSize": 2261,
             "bucket": "0-4%"
           },
           "exactaConfidence": {
@@ -2242,7 +2245,7 @@
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝20-29%帯の実績的中率39.9%(n=1028) / 2連単5-9%帯の実績的中率11.9%(n=1063) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
+            "reason": "単勝20-29%帯の実績的中率39.9%(n=1029) / 2連単5-9%帯の実績的中率11.9%(n=1063) / 3連単0-4%帯の実績的中率5.6%(n=2261)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -2473,25 +2476,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
-            "tier": "B",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "tier": "C",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -2722,25 +2725,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -2977,19 +2980,19 @@
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -3500,9 +3503,12 @@
             "reason": "単勝20-29%帯の実績的中率39.9%(n=1028) / 2連単10-14%帯の実績的中率19.4%(n=2315) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 2,
+            "name": "大瀧 明日香"
+          },
+          "actualCombo": "2-3-1"
         },
         {
           "number": 3,
@@ -3977,25 +3983,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -4226,14 +4232,14 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.39883268482490275,
-            "sampleSize": 1028,
+            "hitRate": 0.39941690962099125,
+            "sampleSize": 1029,
             "bucket": "20-29%"
           },
           "betConfidence": {
             "isConfident": false,
-            "hitRate": 0.05575221238938053,
-            "sampleSize": 2260,
+            "hitRate": 0.05572755417956656,
+            "sampleSize": 2261,
             "bucket": "0-4%"
           },
           "exactaConfidence": {
@@ -4244,7 +4250,7 @@
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝20-29%帯の実績的中率39.9%(n=1028) / 2連単5-9%帯の実績的中率11.9%(n=1063) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
+            "reason": "単勝20-29%帯の実績的中率39.9%(n=1029) / 2連単5-9%帯の実績的中率11.9%(n=1063) / 3連単0-4%帯の実績的中率5.6%(n=2261)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -4475,25 +4481,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -4724,25 +4730,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.14970257766027759,
-            "sampleSize": 3026,
+            "hitRate": 0.14998348199537495,
+            "sampleSize": 3027,
             "bucket": "10-14%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単10-14%帯の実績的中率15.0%(n=3026) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単10-14%帯の実績的中率15.0%(n=3027) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -4973,25 +4979,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.4932003626473255,
-            "sampleSize": 2206,
+            "hitRate": 0.4929768917082012,
+            "sampleSize": 2207,
             "bucket": "30-39%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.1939524838012959,
-            "sampleSize": 2315,
+            "hitRate": 0.19421665947345707,
+            "sampleSize": 2317,
             "bucket": "10-14%"
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝30-39%帯の実績的中率49.3%(n=2206) / 2連単10-14%帯の実績的中率19.4%(n=2315) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝30-39%帯の実績的中率49.3%(n=2207) / 2連単10-14%帯の実績的中率19.4%(n=2317) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -5222,25 +5228,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.4932003626473255,
-            "sampleSize": 2206,
+            "hitRate": 0.4929768917082012,
+            "sampleSize": 2207,
             "bucket": "30-39%"
           },
           "betConfidence": {
             "isConfident": false,
-            "hitRate": 0.05575221238938053,
-            "sampleSize": 2260,
+            "hitRate": 0.05572755417956656,
+            "sampleSize": 2261,
             "bucket": "0-4%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.1939524838012959,
-            "sampleSize": 2315,
+            "hitRate": 0.19421665947345707,
+            "sampleSize": 2317,
             "bucket": "10-14%"
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝30-39%帯の実績的中率49.3%(n=2206) / 2連単10-14%帯の実績的中率19.4%(n=2315) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
+            "reason": "単勝30-39%帯の実績的中率49.3%(n=2207) / 2連単10-14%帯の実績的中率19.4%(n=2317) / 3連単0-4%帯の実績的中率5.6%(n=2261)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -5471,25 +5477,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -5720,25 +5726,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -5969,25 +5975,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -6231,19 +6237,19 @@
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -6474,25 +6480,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.4932003626473255,
-            "sampleSize": 2206,
+            "hitRate": 0.4929768917082012,
+            "sampleSize": 2207,
             "bucket": "30-39%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.1939524838012959,
-            "sampleSize": 2315,
+            "hitRate": 0.19421665947345707,
+            "sampleSize": 2317,
             "bucket": "10-14%"
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝30-39%帯の実績的中率49.3%(n=2206) / 2連単10-14%帯の実績的中率19.4%(n=2315) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝30-39%帯の実績的中率49.3%(n=2207) / 2連単10-14%帯の実績的中率19.4%(n=2317) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -6723,25 +6729,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.14970257766027759,
-            "sampleSize": 3026,
+            "hitRate": 0.14998348199537495,
+            "sampleSize": 3027,
             "bucket": "10-14%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単10-14%帯の実績的中率15.0%(n=3026) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単10-14%帯の実績的中率15.0%(n=3027) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -6972,25 +6978,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
-            "tier": "B",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "tier": "C",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -7227,19 +7233,19 @@
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -7470,14 +7476,14 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
@@ -7488,7 +7494,7 @@
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単25-29%帯の実績的中率34.1%(n=1947) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単25-29%帯の実績的中率34.1%(n=1947) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -7719,14 +7725,14 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.14970257766027759,
-            "sampleSize": 3026,
+            "hitRate": 0.14998348199537495,
+            "sampleSize": 3027,
             "bucket": "10-14%"
           },
           "exactaConfidence": {
@@ -7737,7 +7743,7 @@
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単25-29%帯の実績的中率34.1%(n=1947) / 3連単10-14%帯の実績的中率15.0%(n=3026) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単25-29%帯の実績的中率34.1%(n=1947) / 3連単10-14%帯の実績的中率15.0%(n=3027) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -7968,25 +7974,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -8217,25 +8223,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.8045634920634921,
-            "sampleSize": 1008,
+            "hitRate": 0.8047571853320119,
+            "sampleSize": 1009,
             "bucket": "70-79%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝70-79%帯の実績的中率80.5%(n=1008) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝70-79%帯の実績的中率80.5%(n=1009) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -8466,25 +8472,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.14970257766027759,
-            "sampleSize": 3026,
+            "hitRate": 0.14998348199537495,
+            "sampleSize": 3027,
             "bucket": "10-14%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単10-14%帯の実績的中率15.0%(n=3026) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単10-14%帯の実績的中率15.0%(n=3027) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -8715,25 +8721,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -8964,25 +8970,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.8045634920634921,
-            "sampleSize": 1008,
+            "hitRate": 0.8047571853320119,
+            "sampleSize": 1009,
             "bucket": "70-79%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝70-79%帯の実績的中率80.5%(n=1008) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝70-79%帯の実績的中率80.5%(n=1009) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -9970,25 +9976,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -10219,14 +10225,14 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.8045634920634921,
-            "sampleSize": 1008,
+            "hitRate": 0.8047571853320119,
+            "sampleSize": 1009,
             "bucket": "70-79%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
@@ -10237,7 +10243,7 @@
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝70-79%帯の実績的中率80.5%(n=1008) / 2連単25-29%帯の実績的中率34.1%(n=1947) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝70-79%帯の実績的中率80.5%(n=1009) / 2連単25-29%帯の実績的中率34.1%(n=1947) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -10468,25 +10474,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -10717,25 +10723,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.14970257766027759,
-            "sampleSize": 3026,
+            "hitRate": 0.14998348199537495,
+            "sampleSize": 3027,
             "bucket": "10-14%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単10-14%帯の実績的中率15.0%(n=3026) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単10-14%帯の実績的中率15.0%(n=3027) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -10966,25 +10972,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.4932003626473255,
-            "sampleSize": 2206,
+            "hitRate": 0.4929768917082012,
+            "sampleSize": 2207,
             "bucket": "30-39%"
           },
           "betConfidence": {
             "isConfident": false,
-            "hitRate": 0.05575221238938053,
-            "sampleSize": 2260,
+            "hitRate": 0.05572755417956656,
+            "sampleSize": 2261,
             "bucket": "0-4%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.1939524838012959,
-            "sampleSize": 2315,
+            "hitRate": 0.19421665947345707,
+            "sampleSize": 2317,
             "bucket": "10-14%"
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝30-39%帯の実績的中率49.3%(n=2206) / 2連単10-14%帯の実績的中率19.4%(n=2315) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
+            "reason": "単勝30-39%帯の実績的中率49.3%(n=2207) / 2連単10-14%帯の実績的中率19.4%(n=2317) / 3連単0-4%帯の実績的中率5.6%(n=2261)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -11215,25 +11221,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -11464,25 +11470,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -11713,25 +11719,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -11962,25 +11968,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -13247,9 +13253,12 @@
             "reason": "単勝30-39%帯の実績的中率49.3%(n=2206) / 2連単10-14%帯の実績的中率19.4%(n=2315) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 2,
+            "name": "梶野 学志"
+          },
+          "actualCombo": "2-4-5"
         },
         {
           "number": 6,
@@ -13504,18 +13513,18 @@
           "number": 7,
           "close": "2026-12-19 11:41:00",
           "grade": "ippan",
-          "weather": null,
-          "windDirection": null,
-          "windSpeed": null,
-          "waveHeight": null,
-          "temperature": null,
-          "waterTemperature": null,
+          "weather": "曇り",
+          "windDirection": "12",
+          "windSpeed": 2.0,
+          "waveHeight": 2.0,
+          "temperature": 9.0,
+          "waterTemperature": 10.0,
           "boats": [
             {
               "lane": 1,
               "name": "渡邊 雄斗",
               "class": "B1",
-              "pct": 28,
+              "pct": 26,
               "natWin": 4.97,
               "localWin": 1.28,
               "natPlace": 29.41,
@@ -13530,7 +13539,7 @@
               "lane": 2,
               "name": "芦澤 望",
               "class": "A2",
-              "pct": 22,
+              "pct": 23,
               "natWin": 5.72,
               "localWin": 7.13,
               "natPlace": 36.52,
@@ -13545,7 +13554,7 @@
               "lane": 3,
               "name": "塩田 雄一",
               "class": "B1",
-              "pct": 12,
+              "pct": 13,
               "natWin": 4.05,
               "localWin": 4.35,
               "natPlace": 18.97,
@@ -13607,7 +13616,7 @@
               "lane": 1,
               "name": "渡邊 雄斗",
               "class": "B1",
-              "pct": 28,
+              "pct": 26,
               "natWin": 4.97,
               "localWin": 1.28,
               "natPlace": 29.41,
@@ -13622,7 +13631,7 @@
               "lane": 2,
               "name": "芦澤 望",
               "class": "A2",
-              "pct": 22,
+              "pct": 23,
               "natWin": 5.72,
               "localWin": 7.13,
               "natPlace": 36.52,
@@ -13667,7 +13676,7 @@
               "lane": 3,
               "name": "塩田 雄一",
               "class": "B1",
-              "pct": 12,
+              "pct": 13,
               "natWin": 4.05,
               "localWin": 4.35,
               "natPlace": 18.97,
@@ -13697,41 +13706,41 @@
           "bets": [
             {
               "combo": "1-2-4",
-              "prob": "3.1%"
+              "prob": "3.0%"
             },
             {
               "combo": "2-1-4",
-              "prob": "2.9%"
-            },
-            {
-              "combo": "1-4-2",
-              "prob": "2.9%"
+              "prob": "2.8%"
             },
             {
               "combo": "1-2-5",
-              "prob": "2.9%"
+              "prob": "2.8%"
+            },
+            {
+              "combo": "1-4-2",
+              "prob": "2.8%"
             }
           ],
           "exactaBets": [
             {
               "combo": "1-2",
-              "prob": "8.7%"
+              "prob": "8.4%"
             },
             {
               "combo": "2-1",
-              "prob": "8.0%"
+              "prob": "7.9%"
             }
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.39883268482490275,
-            "sampleSize": 1028,
+            "hitRate": 0.39941690962099125,
+            "sampleSize": 1029,
             "bucket": "20-29%"
           },
           "betConfidence": {
             "isConfident": false,
-            "hitRate": 0.05575221238938053,
-            "sampleSize": 2260,
+            "hitRate": 0.05572755417956656,
+            "sampleSize": 2261,
             "bucket": "0-4%"
           },
           "exactaConfidence": {
@@ -13742,7 +13751,7 @@
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝20-29%帯の実績的中率39.9%(n=1028) / 2連単5-9%帯の実績的中率11.9%(n=1063) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
+            "reason": "単勝20-29%帯の実績的中率39.9%(n=1029) / 2連単5-9%帯の実績的中率11.9%(n=1063) / 3連単0-4%帯の実績的中率5.6%(n=2261)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -13973,25 +13982,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.4932003626473255,
-            "sampleSize": 2206,
+            "hitRate": 0.4929768917082012,
+            "sampleSize": 2207,
             "bucket": "30-39%"
           },
           "betConfidence": {
             "isConfident": false,
-            "hitRate": 0.05575221238938053,
-            "sampleSize": 2260,
+            "hitRate": 0.05572755417956656,
+            "sampleSize": 2261,
             "bucket": "0-4%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.1939524838012959,
-            "sampleSize": 2315,
+            "hitRate": 0.19421665947345707,
+            "sampleSize": 2317,
             "bucket": "10-14%"
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝30-39%帯の実績的中率49.3%(n=2206) / 2連単10-14%帯の実績的中率19.4%(n=2315) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
+            "reason": "単勝30-39%帯の実績的中率49.3%(n=2207) / 2連単10-14%帯の実績的中率19.4%(n=2317) / 3連単0-4%帯の実績的中率5.6%(n=2261)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -14222,25 +14231,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.4932003626473255,
-            "sampleSize": 2206,
+            "hitRate": 0.4929768917082012,
+            "sampleSize": 2207,
             "bucket": "30-39%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.1939524838012959,
-            "sampleSize": 2315,
+            "hitRate": 0.19421665947345707,
+            "sampleSize": 2317,
             "bucket": "10-14%"
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝30-39%帯の実績的中率49.3%(n=2206) / 2連単10-14%帯の実績的中率19.4%(n=2315) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝30-39%帯の実績的中率49.3%(n=2207) / 2連単10-14%帯の実績的中率19.4%(n=2317) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -14471,25 +14480,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.14970257766027759,
-            "sampleSize": 3026,
+            "hitRate": 0.14998348199537495,
+            "sampleSize": 3027,
             "bucket": "10-14%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単10-14%帯の実績的中率15.0%(n=3026) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単10-14%帯の実績的中率15.0%(n=3027) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -14720,25 +14729,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -14969,25 +14978,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -15975,25 +15984,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -16230,19 +16239,19 @@
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -16473,25 +16482,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.8045634920634921,
-            "sampleSize": 1008,
+            "hitRate": 0.8047571853320119,
+            "sampleSize": 1009,
             "bucket": "70-79%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝70-79%帯の実績的中率80.5%(n=1008) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝70-79%帯の実績的中率80.5%(n=1009) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -16722,25 +16731,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -16971,14 +16980,14 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.14970257766027759,
-            "sampleSize": 3026,
+            "hitRate": 0.14998348199537495,
+            "sampleSize": 3027,
             "bucket": "10-14%"
           },
           "exactaConfidence": {
@@ -16989,7 +16998,7 @@
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単25-29%帯の実績的中率34.1%(n=1947) / 3連単10-14%帯の実績的中率15.0%(n=3026) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単25-29%帯の実績的中率34.1%(n=1947) / 3連単10-14%帯の実績的中率15.0%(n=3027) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -17220,14 +17229,14 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
@@ -17238,7 +17247,7 @@
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単25-29%帯の実績的中率34.1%(n=1947) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単25-29%帯の実績的中率34.1%(n=1947) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -17469,25 +17478,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
-            "tier": "B",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "tier": "C",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -17718,25 +17727,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -17967,25 +17976,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -19504,9 +19513,12 @@
             "reason": "単勝70-79%帯の実績的中率80.5%(n=1008) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 荒れ水面のため1段階格下げ",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "田口 節子"
+          },
+          "actualCombo": "1-2-6"
         },
         {
           "number": 7,
@@ -19981,25 +19993,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.4932003626473255,
-            "sampleSize": 2206,
+            "hitRate": 0.4929768917082012,
+            "sampleSize": 2207,
             "bucket": "30-39%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.1939524838012959,
-            "sampleSize": 2315,
+            "hitRate": 0.19421665947345707,
+            "sampleSize": 2317,
             "bucket": "10-14%"
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝30-39%帯の実績的中率49.3%(n=2206) / 2連単10-14%帯の実績的中率19.4%(n=2315) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝30-39%帯の実績的中率49.3%(n=2207) / 2連単10-14%帯の実績的中率19.4%(n=2317) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -20230,25 +20242,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.14970257766027759,
-            "sampleSize": 3026,
+            "hitRate": 0.14998348199537495,
+            "sampleSize": 3027,
             "bucket": "10-14%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単10-14%帯の実績的中率15.0%(n=3026) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単10-14%帯の実績的中率15.0%(n=3027) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -20452,7 +20464,7 @@
           "bets": [
             {
               "combo": "1-3-4",
-              "prob": "9.9%"
+              "prob": "10.0%"
             },
             {
               "combo": "1-3-2",
@@ -20460,7 +20472,7 @@
             },
             {
               "combo": "1-4-3",
-              "prob": "7.5%"
+              "prob": "7.6%"
             },
             {
               "combo": "1-2-3",
@@ -20479,15 +20491,15 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
-            "bucket": "5-9%"
+            "hitRate": 0.14998348199537495,
+            "sampleSize": 3027,
+            "bucket": "10-14%"
           },
           "exactaConfidence": {
             "isConfident": true,
@@ -20497,7 +20509,7 @@
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単25-29%帯の実績的中率34.1%(n=1947) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単25-29%帯の実績的中率34.1%(n=1947) / 3連単10-14%帯の実績的中率15.0%(n=3027) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -20709,7 +20721,7 @@
             },
             {
               "combo": "1-3-4",
-              "prob": "5.5%"
+              "prob": "5.6%"
             },
             {
               "combo": "1-2-4",
@@ -20728,25 +20740,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -20977,25 +20989,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -21254,9 +21266,12 @@
             "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単30-34%帯の実績的中率41.1%(n=591) / 3連単10-14%帯の実績的中率15.0%(n=3026) / 荒れ水面のため1段階格下げ",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "清水 敦揮"
+          },
+          "actualCombo": "1-2-3"
         },
         {
           "number": 2,
@@ -21731,25 +21746,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -21980,25 +21995,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -22229,25 +22244,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -22478,14 +22493,14 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.39883268482490275,
-            "sampleSize": 1028,
+            "hitRate": 0.39941690962099125,
+            "sampleSize": 1029,
             "bucket": "20-29%"
           },
           "betConfidence": {
             "isConfident": false,
-            "hitRate": 0.05575221238938053,
-            "sampleSize": 2260,
+            "hitRate": 0.05572755417956656,
+            "sampleSize": 2261,
             "bucket": "0-4%"
           },
           "exactaConfidence": {
@@ -22496,7 +22511,7 @@
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝20-29%帯の実績的中率39.9%(n=1028) / 2連単5-9%帯の実績的中率11.9%(n=1063) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
+            "reason": "単勝20-29%帯の実績的中率39.9%(n=1029) / 2連単5-9%帯の実績的中率11.9%(n=1063) / 3連単0-4%帯の実績的中率5.6%(n=2261)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -22733,19 +22748,19 @@
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -22976,14 +22991,14 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.39883268482490275,
-            "sampleSize": 1028,
+            "hitRate": 0.39941690962099125,
+            "sampleSize": 1029,
             "bucket": "20-29%"
           },
           "betConfidence": {
             "isConfident": false,
-            "hitRate": 0.05575221238938053,
-            "sampleSize": 2260,
+            "hitRate": 0.05572755417956656,
+            "sampleSize": 2261,
             "bucket": "0-4%"
           },
           "exactaConfidence": {
@@ -22994,7 +23009,7 @@
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝20-29%帯の実績的中率39.9%(n=1028) / 2連単5-9%帯の実績的中率11.9%(n=1063) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
+            "reason": "単勝20-29%帯の実績的中率39.9%(n=1029) / 2連単5-9%帯の実績的中率11.9%(n=1063) / 3連単0-4%帯の実績的中率5.6%(n=2261)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -23225,25 +23240,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
-            "tier": "B",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "tier": "C",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -23474,25 +23489,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -23723,25 +23738,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -23972,25 +23987,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -24501,9 +24516,12 @@
             "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 2,
+            "name": "森定 晃史"
+          },
+          "actualCombo": "2-6-1"
         },
         {
           "number": 3,
@@ -25227,25 +25245,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.4932003626473255,
-            "sampleSize": 2206,
+            "hitRate": 0.4929768917082012,
+            "sampleSize": 2207,
             "bucket": "30-39%"
           },
           "betConfidence": {
             "isConfident": false,
-            "hitRate": 0.05575221238938053,
-            "sampleSize": 2260,
+            "hitRate": 0.05572755417956656,
+            "sampleSize": 2261,
             "bucket": "0-4%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.1939524838012959,
-            "sampleSize": 2315,
+            "hitRate": 0.19421665947345707,
+            "sampleSize": 2317,
             "bucket": "10-14%"
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝30-39%帯の実績的中率49.3%(n=2206) / 2連単10-14%帯の実績的中率19.4%(n=2315) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
+            "reason": "単勝30-39%帯の実績的中率49.3%(n=2207) / 2連単10-14%帯の実績的中率19.4%(n=2317) / 3連単0-4%帯の実績的中率5.6%(n=2261)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -25482,19 +25500,19 @@
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -25725,25 +25743,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.8045634920634921,
-            "sampleSize": 1008,
+            "hitRate": 0.8047571853320119,
+            "sampleSize": 1009,
             "bucket": "70-79%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝70-79%帯の実績的中率80.5%(n=1008) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝70-79%帯の実績的中率80.5%(n=1009) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -25974,25 +25992,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -26229,19 +26247,19 @@
           },
           "betConfidence": {
             "isConfident": false,
-            "hitRate": 0.05575221238938053,
-            "sampleSize": 2260,
+            "hitRate": 0.05572755417956656,
+            "sampleSize": 2261,
             "bucket": "0-4%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.1939524838012959,
-            "sampleSize": 2315,
+            "hitRate": 0.19421665947345707,
+            "sampleSize": 2317,
             "bucket": "10-14%"
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単10-14%帯の実績的中率19.4%(n=2315) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
+            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単10-14%帯の実績的中率19.4%(n=2317) / 3連単0-4%帯の実績的中率5.6%(n=2261)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -26472,25 +26490,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -26721,25 +26739,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -26970,25 +26988,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -27232,19 +27250,19 @@
           },
           "betConfidence": {
             "isConfident": false,
-            "hitRate": 0.05575221238938053,
-            "sampleSize": 2260,
+            "hitRate": 0.05572755417956656,
+            "sampleSize": 2261,
             "bucket": "0-4%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.1939524838012959,
-            "sampleSize": 2315,
+            "hitRate": 0.19421665947345707,
+            "sampleSize": 2317,
             "bucket": "10-14%"
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単10-14%帯の実績的中率19.4%(n=2315) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
+            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単10-14%帯の実績的中率19.4%(n=2317) / 3連単0-4%帯の実績的中率5.6%(n=2261)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -27481,19 +27499,19 @@
           },
           "betConfidence": {
             "isConfident": false,
-            "hitRate": 0.05575221238938053,
-            "sampleSize": 2260,
+            "hitRate": 0.05572755417956656,
+            "sampleSize": 2261,
             "bucket": "0-4%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.1939524838012959,
-            "sampleSize": 2315,
+            "hitRate": 0.19421665947345707,
+            "sampleSize": 2317,
             "bucket": "10-14%"
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単10-14%帯の実績的中率19.4%(n=2315) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
+            "reason": "単勝40-49%帯の実績的中率50.1%(n=1719) / 2連単10-14%帯の実績的中率19.4%(n=2317) / 3連単0-4%帯の実績的中率5.6%(n=2261)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -27724,25 +27742,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.4932003626473255,
-            "sampleSize": 2206,
+            "hitRate": 0.4929768917082012,
+            "sampleSize": 2207,
             "bucket": "30-39%"
           },
           "betConfidence": {
             "isConfident": false,
-            "hitRate": 0.05575221238938053,
-            "sampleSize": 2260,
+            "hitRate": 0.05572755417956656,
+            "sampleSize": 2261,
             "bucket": "0-4%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.1939524838012959,
-            "sampleSize": 2315,
+            "hitRate": 0.19421665947345707,
+            "sampleSize": 2317,
             "bucket": "10-14%"
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝30-39%帯の実績的中率49.3%(n=2206) / 2連単10-14%帯の実績的中率19.4%(n=2315) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
+            "reason": "単勝30-39%帯の実績的中率49.3%(n=2207) / 2連単10-14%帯の実績的中率19.4%(n=2317) / 3連単0-4%帯の実績的中率5.6%(n=2261)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -27973,14 +27991,14 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.39883268482490275,
-            "sampleSize": 1028,
+            "hitRate": 0.39941690962099125,
+            "sampleSize": 1029,
             "bucket": "20-29%"
           },
           "betConfidence": {
             "isConfident": false,
-            "hitRate": 0.05575221238938053,
-            "sampleSize": 2260,
+            "hitRate": 0.05572755417956656,
+            "sampleSize": 2261,
             "bucket": "0-4%"
           },
           "exactaConfidence": {
@@ -27991,7 +28009,7 @@
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝20-29%帯の実績的中率39.9%(n=1028) / 2連単5-9%帯の実績的中率11.9%(n=1063) / 3連単0-4%帯の実績的中率5.6%(n=2260)",
+            "reason": "単勝20-29%帯の実績的中率39.9%(n=1029) / 2連単5-9%帯の実績的中率11.9%(n=1063) / 3連単0-4%帯の実績的中率5.6%(n=2261)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -28222,25 +28240,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.8045634920634921,
-            "sampleSize": 1008,
+            "hitRate": 0.8047571853320119,
+            "sampleSize": 1009,
             "bucket": "70-79%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝70-79%帯の実績的中率80.5%(n=1008) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝70-79%帯の実績的中率80.5%(n=1009) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -28471,25 +28489,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.4932003626473255,
-            "sampleSize": 2206,
+            "hitRate": 0.4929768917082012,
+            "sampleSize": 2207,
             "bucket": "30-39%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.1939524838012959,
-            "sampleSize": 2315,
+            "hitRate": 0.19421665947345707,
+            "sampleSize": 2317,
             "bucket": "10-14%"
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝30-39%帯の実績的中率49.3%(n=2206) / 2連単10-14%帯の実績的中率19.4%(n=2315) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝30-39%帯の実績的中率49.3%(n=2207) / 2連単10-14%帯の実績的中率19.4%(n=2317) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -28720,25 +28738,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.8045634920634921,
-            "sampleSize": 1008,
+            "hitRate": 0.8047571853320119,
+            "sampleSize": 1009,
             "bucket": "70-79%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.14970257766027759,
-            "sampleSize": 3026,
+            "hitRate": 0.14998348199537495,
+            "sampleSize": 3027,
             "bucket": "10-14%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝70-79%帯の実績的中率80.5%(n=1008) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単10-14%帯の実績的中率15.0%(n=3026) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝70-79%帯の実績的中率80.5%(n=1009) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単10-14%帯の実績的中率15.0%(n=3027) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -28969,25 +28987,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -29218,14 +29236,14 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
@@ -29236,7 +29254,7 @@
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単25-29%帯の実績的中率34.1%(n=1947) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単25-29%帯の実績的中率34.1%(n=1947) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -29467,25 +29485,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.14970257766027759,
-            "sampleSize": 3026,
+            "hitRate": 0.14998348199537495,
+            "sampleSize": 3027,
             "bucket": "10-14%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単10-14%帯の実績的中率15.0%(n=3026) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単10-14%帯の実績的中率15.0%(n=3027) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -29716,25 +29734,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -29965,25 +29983,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -31979,25 +31997,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.4932003626473255,
-            "sampleSize": 2206,
+            "hitRate": 0.4929768917082012,
+            "sampleSize": 2207,
             "bucket": "30-39%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝30-39%帯の実績的中率49.3%(n=2206) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝30-39%帯の実績的中率49.3%(n=2207) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -32228,25 +32246,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.8045634920634921,
-            "sampleSize": 1008,
+            "hitRate": 0.8047571853320119,
+            "sampleSize": 1009,
             "bucket": "70-79%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝70-79%帯の実績的中率80.5%(n=1008) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝70-79%帯の実績的中率80.5%(n=1009) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -32477,25 +32495,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -32726,25 +32744,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -32975,25 +32993,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.8045634920634921,
-            "sampleSize": 1008,
+            "hitRate": 0.8047571853320119,
+            "sampleSize": 1009,
             "bucket": "70-79%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝70-79%帯の実績的中率80.5%(n=1008) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝70-79%帯の実績的中率80.5%(n=1009) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -33231,25 +33249,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.14970257766027759,
-            "sampleSize": 3026,
+            "hitRate": 0.14998348199537495,
+            "sampleSize": 3027,
             "bucket": "10-14%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単10-14%帯の実績的中率15.0%(n=3026) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単10-14%帯の実績的中率15.0%(n=3027) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -33480,25 +33498,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -33729,25 +33747,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
-            "tier": "B",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "tier": "C",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -33978,25 +33996,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -34227,25 +34245,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -34476,25 +34494,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -34725,25 +34743,25 @@
           ],
           "confidence": {
             "isConfident": false,
-            "hitRate": 0.5833067856005097,
-            "sampleSize": 3139,
+            "hitRate": 0.5832537408468641,
+            "sampleSize": 3141,
             "bucket": "50-59%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "C",
-            "reason": "単勝50-59%帯の実績的中率58.3%(n=3139) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝50-59%帯の実績的中率58.3%(n=3141) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -34974,25 +34992,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.28166107815321123,
-            "sampleSize": 3877,
+            "hitRate": 0.2815884476534296,
+            "sampleSize": 3878,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単20-24%帯の実績的中率28.2%(n=3877) / 3連単5-9%帯の実績的中率10.2%(n=7933) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単20-24%帯の実績的中率28.2%(n=3878) / 3連単5-9%帯の実績的中率10.2%(n=7937) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -35223,25 +35241,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -35472,25 +35490,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -35721,25 +35739,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -35970,25 +35988,25 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.7015235457063712,
-            "sampleSize": 4332,
+            "hitRate": 0.7015924301869375,
+            "sampleSize": 4333,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10160090760115971,
-            "sampleSize": 7933,
+            "hitRate": 0.10167569610684138,
+            "sampleSize": 7937,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2279473536824419,
-            "sampleSize": 3571,
+            "hitRate": 0.22809963616008955,
+            "sampleSize": 3573,
             "bucket": "15-19%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率70.2%(n=4332) / 2連単15-19%帯の実績的中率22.8%(n=3571) / 3連単5-9%帯の実績的中率10.2%(n=7933)",
+            "reason": "単勝60-69%帯の実績的中率70.2%(n=4333) / 2連単15-19%帯の実績的中率22.8%(n=3573) / 3連単5-9%帯の実績的中率10.2%(n=7937)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -36001,66 +36019,66 @@
   "course_stats_by_stadium": {
     "2": {
       "1": {
-        "win_rate": 0.421,
+        "win_rate": 0.422,
         "is_fallback": false,
-        "sample_size": 710
+        "sample_size": 711
       },
       "2": {
-        "win_rate": 0.189,
+        "win_rate": 0.188,
         "is_fallback": false,
-        "sample_size": 710
+        "sample_size": 711
       },
       "3": {
         "win_rate": 0.155,
         "is_fallback": false,
-        "sample_size": 710
+        "sample_size": 711
       },
       "4": {
-        "win_rate": 0.137,
+        "win_rate": 0.136,
         "is_fallback": false,
-        "sample_size": 710
+        "sample_size": 711
       },
       "5": {
         "win_rate": 0.079,
         "is_fallback": false,
-        "sample_size": 710
+        "sample_size": 711
       },
       "6": {
         "win_rate": 0.02,
         "is_fallback": false,
-        "sample_size": 704
+        "sample_size": 705
       }
     },
     "5": {
       "1": {
-        "win_rate": 0.537,
+        "win_rate": 0.536,
         "is_fallback": false,
-        "sample_size": 661
+        "sample_size": 662
       },
       "2": {
-        "win_rate": 0.147,
+        "win_rate": 0.148,
         "is_fallback": false,
-        "sample_size": 661
+        "sample_size": 662
       },
       "3": {
         "win_rate": 0.147,
         "is_fallback": false,
-        "sample_size": 661
+        "sample_size": 662
       },
       "4": {
         "win_rate": 0.101,
         "is_fallback": false,
-        "sample_size": 661
+        "sample_size": 662
       },
       "5": {
         "win_rate": 0.048,
         "is_fallback": false,
-        "sample_size": 661
+        "sample_size": 662
       },
       "6": {
         "win_rate": 0.02,
         "is_fallback": false,
-        "sample_size": 651
+        "sample_size": 652
       }
     },
     "7": {
@@ -36129,34 +36147,34 @@
     },
     "10": {
       "1": {
-        "win_rate": 0.529,
+        "win_rate": 0.528,
         "is_fallback": false,
-        "sample_size": 649
+        "sample_size": 650
       },
       "2": {
-        "win_rate": 0.133,
+        "win_rate": 0.134,
         "is_fallback": false,
-        "sample_size": 649
+        "sample_size": 650
       },
       "3": {
-        "win_rate": 0.156,
+        "win_rate": 0.155,
         "is_fallback": false,
-        "sample_size": 649
+        "sample_size": 650
       },
       "4": {
         "win_rate": 0.106,
         "is_fallback": false,
-        "sample_size": 649
+        "sample_size": 650
       },
       "5": {
         "win_rate": 0.06,
         "is_fallback": false,
-        "sample_size": 649
+        "sample_size": 650
       },
       "6": {
         "win_rate": 0.017,
         "is_fallback": false,
-        "sample_size": 643
+        "sample_size": 644
       }
     },
     "13": {
@@ -36195,96 +36213,96 @@
       "1": {
         "win_rate": 0.493,
         "is_fallback": false,
-        "sample_size": 749
+        "sample_size": 750
       },
       "2": {
-        "win_rate": 0.142,
+        "win_rate": 0.141,
         "is_fallback": false,
-        "sample_size": 749
+        "sample_size": 750
       },
       "3": {
         "win_rate": 0.159,
         "is_fallback": false,
-        "sample_size": 749
+        "sample_size": 750
       },
       "4": {
         "win_rate": 0.112,
         "is_fallback": false,
-        "sample_size": 749
+        "sample_size": 750
       },
       "5": {
         "win_rate": 0.079,
         "is_fallback": false,
-        "sample_size": 748
+        "sample_size": 749
       },
       "6": {
         "win_rate": 0.016,
         "is_fallback": false,
-        "sample_size": 734
+        "sample_size": 735
       }
     },
     "16": {
       "1": {
-        "win_rate": 0.493,
+        "win_rate": 0.494,
         "is_fallback": false,
-        "sample_size": 564
+        "sample_size": 565
       },
       "2": {
         "win_rate": 0.149,
         "is_fallback": false,
-        "sample_size": 564
+        "sample_size": 565
       },
       "3": {
         "win_rate": 0.154,
         "is_fallback": false,
-        "sample_size": 564
+        "sample_size": 565
       },
       "4": {
         "win_rate": 0.117,
         "is_fallback": false,
-        "sample_size": 564
+        "sample_size": 565
       },
       "5": {
         "win_rate": 0.062,
         "is_fallback": false,
-        "sample_size": 564
+        "sample_size": 565
       },
       "6": {
         "win_rate": 0.025,
         "is_fallback": false,
-        "sample_size": 563
+        "sample_size": 564
       }
     },
     "17": {
       "1": {
-        "win_rate": 0.61,
+        "win_rate": 0.609,
         "is_fallback": false,
-        "sample_size": 613
+        "sample_size": 614
       },
       "2": {
-        "win_rate": 0.116,
+        "win_rate": 0.117,
         "is_fallback": false,
-        "sample_size": 613
+        "sample_size": 614
       },
       "3": {
-        "win_rate": 0.126,
+        "win_rate": 0.125,
         "is_fallback": false,
-        "sample_size": 613
+        "sample_size": 614
       },
       "4": {
         "win_rate": 0.08,
         "is_fallback": false,
-        "sample_size": 613
+        "sample_size": 614
       },
       "5": {
         "win_rate": 0.054,
         "is_fallback": false,
-        "sample_size": 612
+        "sample_size": 613
       },
       "6": {
         "win_rate": 0.015,
         "is_fallback": false,
-        "sample_size": 601
+        "sample_size": 602
       }
     },
     "19": {
