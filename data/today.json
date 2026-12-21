@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T21:56:17.015093+09:00",
+  "generated_at": "2026-12-21T22:27:51.485569+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -29800,9 +29800,12 @@
             "reason": "単勝70-79%帯の実績的中率80.3%(n=1503) / 2連単25-29%帯の実績的中率33.8%(n=2210) / 3連単5-9%帯の実績的中率10.2%(n=7739)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "水摩 敦"
+          },
+          "actualCombo": "1-2-6"
         },
         {
           "number": 11,
@@ -30057,12 +30060,12 @@
           "number": 12,
           "close": "2026-12-21 22:50:00",
           "grade": "ippan",
-          "weather": null,
-          "windDirection": null,
-          "windSpeed": null,
-          "waveHeight": null,
-          "temperature": null,
-          "waterTemperature": null,
+          "weather": "雨",
+          "windDirection": "2",
+          "windSpeed": 1.0,
+          "waveHeight": 1.0,
+          "temperature": 9.0,
+          "waterTemperature": 12.0,
           "boats": [
             {
               "lane": 1,
@@ -30250,15 +30253,15 @@
           "bets": [
             {
               "combo": "1-3-2",
-              "prob": "9.5%"
+              "prob": "9.6%"
             },
             {
               "combo": "1-3-4",
-              "prob": "7.8%"
+              "prob": "7.9%"
             },
             {
               "combo": "1-2-3",
-              "prob": "7.6%"
+              "prob": "7.7%"
             },
             {
               "combo": "1-4-3",
@@ -30268,11 +30271,11 @@
           "exactaBets": [
             {
               "combo": "1-3",
-              "prob": "24.8%"
+              "prob": "24.9%"
             },
             {
               "combo": "1-2",
-              "prob": "15.1%"
+              "prob": "15.2%"
             }
           ],
           "confidence": {
@@ -30283,8 +30286,8 @@
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10258397932816538,
-            "sampleSize": 7740,
+            "hitRate": 0.10257072729621496,
+            "sampleSize": 7741,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
@@ -30295,7 +30298,7 @@
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率68.9%(n=4219) / 2連単20-24%帯の実績的中率27.9%(n=3913) / 3連単5-9%帯の実績的中率10.3%(n=7740)",
+            "reason": "単勝60-69%帯の実績的中率68.9%(n=4219) / 2連単20-24%帯の実績的中率27.9%(n=3913) / 3連単5-9%帯の実績的中率10.3%(n=7741)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -36372,32 +36375,32 @@
       "1": {
         "win_rate": 0.598,
         "is_fallback": false,
-        "sample_size": 584
+        "sample_size": 585
       },
       "2": {
-        "win_rate": 0.151,
+        "win_rate": 0.15,
         "is_fallback": false,
-        "sample_size": 584
+        "sample_size": 585
       },
       "3": {
         "win_rate": 0.099,
         "is_fallback": false,
-        "sample_size": 584
+        "sample_size": 585
       },
       "4": {
         "win_rate": 0.087,
         "is_fallback": false,
-        "sample_size": 584
+        "sample_size": 585
       },
       "5": {
         "win_rate": 0.046,
         "is_fallback": false,
-        "sample_size": 584
+        "sample_size": 585
       },
       "6": {
         "win_rate": 0.019,
         "is_fallback": false,
-        "sample_size": 578
+        "sample_size": 579
       }
     }
   }
