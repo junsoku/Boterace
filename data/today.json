@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T22:44:35.911107+09:00",
+  "generated_at": "2026-12-24T00:00:37.808694+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -36366,9 +36366,12 @@
             "reason": "単勝70-79%帯の実績的中率80.8%(n=1184) / 2連単25-29%帯の実績的中率34.4%(n=2083) / 3連単5-9%帯の実績的中率10.5%(n=7926)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 3,
+            "name": "峰重 力也"
+          },
+          "actualCombo": "3-1-6"
         }
       ]
     },
@@ -42435,38 +42438,5 @@
       ]
     }
   ],
-  "course_stats_by_stadium": {
-    "20": {
-      "1": {
-        "win_rate": 0.603,
-        "is_fallback": false,
-        "sample_size": 610
-      },
-      "2": {
-        "win_rate": 0.152,
-        "is_fallback": false,
-        "sample_size": 610
-      },
-      "3": {
-        "win_rate": 0.095,
-        "is_fallback": false,
-        "sample_size": 610
-      },
-      "4": {
-        "win_rate": 0.087,
-        "is_fallback": false,
-        "sample_size": 610
-      },
-      "5": {
-        "win_rate": 0.044,
-        "is_fallback": false,
-        "sample_size": 610
-      },
-      "6": {
-        "win_rate": 0.018,
-        "is_fallback": false,
-        "sample_size": 604
-      }
-    }
-  }
+  "course_stats_by_stadium": {}
 }
