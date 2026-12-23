@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T21:42:08.647353+09:00",
+  "generated_at": "2026-12-23T22:13:53.632476+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -35610,9 +35610,12 @@
             "reason": "単勝50-59%帯の実績的中率58.3%(n=3027) / 2連単20-24%帯の実績的中率27.8%(n=3967) / 3連単5-9%帯の実績的中率10.5%(n=7924)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "中野 仁照"
+          },
+          "actualCombo": "1-2-3"
         },
         {
           "number": 10,
@@ -35867,12 +35870,12 @@
           "number": 11,
           "close": "2026-12-23 22:22:00",
           "grade": "ippan",
-          "weather": null,
-          "windDirection": null,
-          "windSpeed": null,
-          "waveHeight": null,
-          "temperature": null,
-          "waterTemperature": null,
+          "weather": "曇り",
+          "windDirection": "2",
+          "windSpeed": 1.0,
+          "waveHeight": 1.0,
+          "temperature": 10.0,
+          "waterTemperature": 13.0,
           "boats": [
             {
               "lane": 1,
@@ -36099,13 +36102,13 @@
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2782959415175195,
-            "sampleSize": 3967,
+            "hitRate": 0.2784778225806452,
+            "sampleSize": 3968,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝70-79%帯の実績的中率80.8%(n=1183) / 2連単20-24%帯の実績的中率27.8%(n=3967) / 3連単5-9%帯の実績的中率10.5%(n=7924)",
+            "reason": "単勝70-79%帯の実績的中率80.8%(n=1183) / 2連単20-24%帯の実績的中率27.8%(n=3968) / 3連単5-9%帯の実績的中率10.5%(n=7924)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -36348,13 +36351,13 @@
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2782959415175195,
-            "sampleSize": 3967,
+            "hitRate": 0.2784778225806452,
+            "sampleSize": 3968,
             "bucket": "20-24%"
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝70-79%帯の実績的中率80.8%(n=1183) / 2連単20-24%帯の実績的中率27.8%(n=3967) / 3連単5-9%帯の実績的中率10.5%(n=7924)",
+            "reason": "単勝70-79%帯の実績的中率80.8%(n=1183) / 2連単20-24%帯の実績的中率27.8%(n=3968) / 3連単5-9%帯の実績的中率10.5%(n=7924)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -42429,34 +42432,34 @@
   "course_stats_by_stadium": {
     "20": {
       "1": {
-        "win_rate": 0.603,
+        "win_rate": 0.604,
         "is_fallback": false,
-        "sample_size": 607
+        "sample_size": 608
       },
       "2": {
-        "win_rate": 0.152,
+        "win_rate": 0.151,
         "is_fallback": false,
-        "sample_size": 607
+        "sample_size": 608
       },
       "3": {
-        "win_rate": 0.096,
+        "win_rate": 0.095,
         "is_fallback": false,
-        "sample_size": 607
+        "sample_size": 608
       },
       "4": {
         "win_rate": 0.087,
         "is_fallback": false,
-        "sample_size": 607
+        "sample_size": 608
       },
       "5": {
         "win_rate": 0.044,
         "is_fallback": false,
-        "sample_size": 607
+        "sample_size": 608
       },
       "6": {
         "win_rate": 0.018,
         "is_fallback": false,
-        "sample_size": 601
+        "sample_size": 602
       }
     }
   }
