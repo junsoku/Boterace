@@ -70,7 +70,7 @@ def build_history(conn: sqlite3.Connection, start: date, end: date, limit: int) 
 
     for race_id, race_date_str, stadium_number, race_number, race_grade, close_at in races:
         snapshots = conn.execute(
-            """SELECT computed_at, top_lane, top_pct, top_bet_combo, is_confident, top_bets_json
+            """SELECT computed_at, top_lane, top_pct, top_bet_combo, is_confident, top_bets_json, race_tier
                FROM prediction_log WHERE race_id = ? ORDER BY computed_at""",
             (race_id,),
         ).fetchall()
@@ -78,7 +78,7 @@ def build_history(conn: sqlite3.Connection, start: date, end: date, limit: int) 
             continue  # このレースは記録開始前に終わっていた(または未記録)
 
         (computed_at, top_lane, top_pct, top_bet_combo,
-         is_confident, top_bets_json) = choose_snapshot(snapshots, close_at)
+         is_confident, top_bets_json, race_tier) = choose_snapshot(snapshots, close_at)
 
         results = conn.execute(
             """SELECT e.boat_number, e.racer_name, r.arrival_order
@@ -161,6 +161,8 @@ def build_history(conn: sqlite3.Connection, start: date, end: date, limit: int) 
             "predictedBetCombo": top_bet_combo,
             "predictedBetCombos": predicted_bet_combos,
             "wasConfident": bool(is_confident),
+            # 締切前に実際に表示していたレース信頼度(A〜D)。記録開始前のレースはNone
+            "tier": race_tier,
             "actualWinner": {"lane": actual_winner_lane, "name": actual_winner_name},
             "actualCombo": actual_combo,
             "winHit": win_hit,
