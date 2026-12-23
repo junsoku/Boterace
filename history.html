@@ -407,6 +407,45 @@
     color:#6B5410;
     line-height:1.7;
   }
+
+  /* ---- 信頼度(A〜D)別の内訳 ---- */
+  .tier-breakdown{
+    margin:0 16px 14px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:10px;
+    overflow:hidden;
+  }
+  .tier-breakdown-title{
+    font-size:12px; font-weight:700; color:var(--navy);
+    padding:10px 12px 6px;
+  }
+  .tier-row{
+    display:grid;
+    grid-template-columns:44px 1fr 1fr 1fr 1fr;
+    align-items:center;
+    gap:4px;
+    padding:8px 12px;
+    border-top:1px solid var(--line);
+    font-size:12px;
+    text-align:right;
+  }
+  .tier-row.head{
+    background:#F5F7F6; color:var(--ink-soft);
+    font-size:10px; font-weight:700;
+  }
+  .tier-row > :first-child{ text-align:left; }
+  .tier-pill{
+    display:inline-block; font-size:10.5px; font-weight:700;
+    padding:2px 7px; border-radius:4px;
+  }
+  .tier-pill.tier-A{ background:var(--accent-soft); color:var(--accent); }
+  .tier-pill.tier-B{ background:#E3EEFB; color:#1D63B4; }
+  .tier-pill.tier-C{ background:#FFF3D6; color:#8A6100; }
+  .tier-pill.tier-D{ background:#FCE8E6; color:#B3261E; }
+  .tier-pill.tier-none{ background:#E4E8EC; color:#5B6B72; }
+  .tier-recovery.plus{ color:var(--accent); font-weight:700; }
+  .tier-note{ font-size:10px; color:var(--ink-soft); padding:6px 12px 10px; line-height:1.5; }
 </style>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -441,6 +480,8 @@
     </div>
   </div>
   <div class="summary-extra" id="summaryExtra"></div>
+
+  <div class="tier-breakdown" id="tierBreakdown" style="display:none;"></div>
 
   <div class="period-switch" id="periodSwitch"></div>
 
@@ -555,6 +596,47 @@ function recomputeSummary(races){
   };
 }
 
+
+// 信頼度(A〜D)別の内訳。race.tier は締切前に実際に表示していた判定(export_history.pyが出力)。
+// 「Aに絞れば本当に回収率が上がるのか」を確かめるための表。
+function renderTierBreakdown(races){
+  const wrap = document.getElementById("tierBreakdown");
+  const ORDER = ["A","B","C","D"];
+  const groups = {};
+  for (const race of races){
+    const t = ORDER.includes(race.tier) ? race.tier : "none";
+    (groups[t] = groups[t] || []).push(race);
+  }
+  const hasTier = ORDER.some(t => groups[t]);
+  if (!hasTier){
+    wrap.style.display = "none";
+    return;
+  }
+  wrap.style.display = "";
+  const keys = ORDER.filter(t => groups[t]).concat(groups.none ? ["none"] : []);
+  const rows = keys.map(t => {
+    const s = recomputeSummary(groups[t]);
+    const rec = s.recoveryRate;
+    const label = t === "none" ? "－" : t;
+    return `
+      <div class="tier-row">
+        <div><span class="tier-pill tier-${t}">${label}</span></div>
+        <div>${s.evaluated}</div>
+        <div>${fmtPct(s.winHitRate)}</div>
+        <div>${fmtPct(s.betHitRate)}</div>
+        <div class="tier-recovery ${rec !== null && rec >= 1 ? "plus" : ""}">${fmtPct(rec)}</div>
+      </div>`;
+  }).join("");
+  wrap.innerHTML = `
+    <div class="tier-breakdown-title">信頼度(A〜D)別の内訳</div>
+    <div class="tier-row head">
+      <div>判定</div><div>レース数</div><div>◎単勝</div><div>本命3連単</div><div>回収率</div>
+    </div>
+    ${rows}
+    <div class="tier-note">回収率は本命3連単を1点100円ずつ買った場合。判定は締切前に実際に表示していたもの(「－」は判定の記録が無いレース)。レース数が少ない区分は数字がブレやすいので注意。</div>
+  `;
+}
+
 function renderPeriodSwitch(){
   const wrap = document.getElementById("periodSwitch");
   wrap.innerHTML = "";
@@ -577,6 +659,7 @@ function applyPeriod(){
   const periodEnd = races.length ? races[0].date : RAW_DATA.periodEnd;
   renderPeriodSwitch();
   renderSummary({ periodStart, periodEnd, summary });
+  renderTierBreakdown(races);
   renderTrendChart(races);
   renderList({ races });
 }
