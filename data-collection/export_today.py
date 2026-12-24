@@ -64,11 +64,15 @@ FEATURE_COLS = [
     "racer_recent_avg_order",
     "racer_recent_win_rate",
     "start_course",
+    "wind_u",
+    "wind_v",
+    "is_calm",
+    "stadium_number",
 ]
 
 # レース内の相対値(順位・平均との差)。計算ロジックは学習側と完全に同じにするため、
 # build_features.py の関数をそのまま使う(ここで別実装すると補完値などがズレる)。
-from build_features import REL_COLS, relative_features_one_race  # noqa: E402
+from build_features import REL_COLS, relative_features_one_race, wind_components  # noqa: E402
 FEATURE_COLS += [f"{c}_{s}" for c in REL_COLS for s in ("rank", "diff")]
 
 # 特徴量の不一致(学習側と予測側で数・名前・順番がズレる)は、LightGBMの分かりにくいエラー
@@ -184,6 +188,10 @@ def predict_with_model(entries: list, course_stats: dict, model, race_context: d
     race_context: {"wind_speed_m":.., "wave_height_cm":..} (レース単位の値なので全艇共通)
     """
     race_context = race_context or {}
+    # 風向ベクトルはレース単位(全艇共通)。race_contextに wind_direction / stadium_number が
+    # 無い呼び出し元でも動くよう、無ければ「風の影響なし」「場番号0」で埋める。
+    wind_u, wind_v, is_calm = wind_components(race_context.get("wind_direction"), race_context.get("wind_speed_m"))
+    stadium_number = race_context.get("stadium_number") or 0
     rows = []
     for e in entries:
         stat = course_stats.get(e["boat_number"], {}) if course_stats else {}
@@ -216,6 +224,10 @@ def predict_with_model(entries: list, course_stats: dict, model, race_context: d
             "racer_recent_avg_order": e.get("racer_recent_avg_order") if e.get("racer_recent_avg_order") is not None else 3.5,
             "racer_recent_win_rate": e.get("racer_recent_win_rate") if e.get("racer_recent_win_rate") is not None else (1/6),
             "start_course": e.get("start_course") if e.get("start_course") is not None else e.get("boat_number", 3),
+            "wind_u": wind_u,
+            "wind_v": wind_v,
+            "is_calm": is_calm,
+            "stadium_number": stadium_number,
         })
     # 相対値は「補完前の生の値」から計算する(学習側と同じ)。上のrowsは欠損を固定値
     # (展示タイム6.80等)で埋めているため、それを使うと展示前の6艇が全員同順位になってしまう。
@@ -501,6 +513,8 @@ def build_today_json(conn: sqlite3.Connection, target_date: date, model=None, pr
             "avg_exhibition_time": avg_exhibition_time,
             "temperature_c": temperature_c,
             "water_temperature_c": water_temperature_c,
+            "wind_direction": wind_direction,
+            "stadium_number": stadium_number,
         }
 
         boat_dicts = []

@@ -103,14 +103,15 @@ def _iter_calibration_races(conn: sqlite3.Connection, lookback_days: int, model=
 
     races = conn.execute(
         """SELECT race_id, race_date, stadium_number, race_grade, wave_height_cm, wind_speed_m,
-                  temperature_c, water_temperature_c
+                  temperature_c, water_temperature_c, wind_direction
            FROM races WHERE race_date BETWEEN ? AND ?""",
         (start.isoformat(), end.isoformat()),
     ).fetchall()
 
     timeline_cache = {}
 
-    for race_id, race_date, stadium_number, race_grade, wave, wind, temperature_c, water_temperature_c in races:
+    for (race_id, race_date, stadium_number, race_grade, wave, wind, temperature_c, water_temperature_c,
+         wind_direction) in races:
         entries = conn.execute(
             """SELECT e.boat_number, e.racer_registration_number, e.racer_class,
                       e.national_win_rate, e.national_2連率, e.local_win_rate, e.local_2連率,
@@ -142,7 +143,9 @@ def _iter_calibration_races(conn: sqlite3.Connection, lookback_days: int, model=
         avg_exh = sum(exh_values) / len(exh_values) if exh_values else None
         race_context = {"wave_height_cm": wave, "wind_speed_m": wind, "race_grade": race_grade,
                          "avg_exhibition_time": avg_exh,
-                         "temperature_c": temperature_c, "water_temperature_c": water_temperature_c}
+                         "temperature_c": temperature_c, "water_temperature_c": water_temperature_c,
+                         # 風向ベクトル用(本番のexport_today.pyと同じ特徴量にするため)
+                         "wind_direction": wind_direction, "stadium_number": stadium_number}
 
         boat_dicts = []
         for (bn, reg_no, racer_class, nat, nat_2r, local, local_2r, motor_2r, motor_3r, hull_2r, avg_st,

@@ -60,6 +60,14 @@ FEATURE_COLS = [
     "racer_recent_win_rate",
     # 展示での進入コース(号艇番号とズレることがある実測値。previews.start_course)
     "start_course",
+    # ここから風向(races.wind_direction: 1〜16=16方位、17=無風)。
+    # 同じ方角の風でも場の水面の向きで追い風/向かい風が変わるため、風を「風速×sin/cos」の
+    # 2成分のベクトルにして場番号と一緒に渡し、場ごとの効き方はモデルに学習させる。
+    # (場ごとの水面の向きの表を用意しなくて済む。番号が北から始まるかどうかにも依存しない)
+    "wind_u",
+    "wind_v",
+    "is_calm",
+    "stadium_number",
 ]
 
 # レース内の相対値(同じレースの他艇と比べてどうか)。
@@ -78,6 +86,29 @@ REL_COLS = {
     "racer_recent_avg_order": True,
 }
 FEATURE_COLS += [f"{c}_{s}" for c in REL_COLS for s in ("rank", "diff")]
+
+
+def wind_components(direction, speed) -> tuple:
+    """風向番号(1〜16=16方位、17=無風)と風速から (wind_u, wind_v, is_calm) を返す。
+    学習側(build_features)と予想側(export_today/confidence)で必ずこの関数を使うこと。
+    風向が不明(直前情報の発表前など)・風速が不明のときは (0.0, 0.0, 0) =「風の影響なし」扱い。"""
+    import math
+    try:
+        d = int(direction)
+    except (TypeError, ValueError):
+        return 0.0, 0.0, 0
+    if d == 17:
+        return 0.0, 0.0, 1
+    if not 1 <= d <= 16:
+        return 0.0, 0.0, 0
+    try:
+        sp = float(speed)
+    except (TypeError, ValueError):
+        return 0.0, 0.0, 0
+    if sp != sp:  # NaN
+        return 0.0, 0.0, 0
+    rad = math.radians((d - 1) * 22.5)
+    return sp * math.sin(rad), sp * math.cos(rad), 0
 
 
 def add_relative_features(df: pd.DataFrame) -> pd.DataFrame:
@@ -125,7 +156,7 @@ def build_features(conn: sqlite3.Connection) -> tuple[pd.DataFrame, list]:
     query = """
         SELECT
             races.race_id, races.race_date, races.stadium_number, races.race_number,
-            races.wind_speed_m, races.wave_height_cm,
+            races.wind_speed_m, races.wave_height_cm, races.wind_direction,
             races.temperature_c, races.water_temperature_c,
             e.entry_id, e.boat_number, e.racer_registration_number, e.racer_name,
             e.racer_class,
@@ -197,6 +228,12 @@ def build_features(conn: sqlite3.Connection) -> tuple[pd.DataFrame, list]:
 
     # 級別(文字列)を序列の数値に変換。未知の値/欠損は後段の中央値補完に任せる。
     df["racer_class_rank"] = df["racer_class"].map(RACER_CLASS_RANK)
+
+    # 風向ベクトル(欠損は関数内で0扱いにするため、下の中央値補完の影響を受けない)
+    wind = [wind_components(d, sp) for d, sp in zip(df["wind_direction"], df["wind_speed_m"])]
+    df["wind_u"] = [w[0] for w in wind]
+    df["wind_v"] = [w[1] for w in wind]
+    df["is_calm"] = [w[2] for w in wind]
 
     # レース内の相対値(中央値補完の前に計算する。補完後だと欠損艇が「平均的な艇」扱いになり順位が歪むため)
     df = add_relative_features(df)
