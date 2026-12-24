@@ -45,10 +45,26 @@ jobs:
         # ランク学習化により model_2nd.txt / model_3rd.txt は生成されなくなった
         # (model.txt 1つで1着〜6着すべての着順スコアを表現する)。
 
+      - name: 分析レポートを出力(特徴量の効き具合・1号艇ベースライン)
+        run: |
+          python data-collection/report_model.py \
+            --model data-collection/model.txt \
+            --features data-collection/features.csv \
+            --importance-out data-collection/feature_importance.csv \
+            --baseline-out data-collection/baseline_history.csv
+        # レポートは分析用のおまけなので、失敗しても学習結果のpushは止めない
+        continue-on-error: true
+
       - name: モデルをコミットしてpush
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data-collection/model.txt data-collection/training_history.csv
+          # 分析レポートは出力できた時だけ追加する(無い時にgit addするとエラーで止まるため)
+          for f in data-collection/feature_importance.csv data-collection/baseline_history.csv; do
+            [ -f "$f" ] && git add "$f"
+          done
           git diff --cached --quiet || git commit -m "MLモデルを学習・更新"
+          # update-data.yml(30分おき)が先にpushしているとrejectされるため、取り込んでからpushする
+          git pull --rebase origin ${{ github.ref_name }}
           git push
