@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T21:10:54.257174+09:00",
+  "generated_at": "2026-12-24T21:42:06.547231+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -35358,9 +35358,12 @@
             "reason": "単勝70-79%帯の実績的中率81.1%(n=1424) / 2連単25-29%帯の実績的中率34.2%(n=2213) / 3連単10-14%帯の実績的中率15.5%(n=3398) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "水摩 敦"
+          },
+          "actualCombo": "1-3-2"
         },
         {
           "number": 9,
@@ -35615,12 +35618,12 @@
           "number": 10,
           "close": "2026-12-24 21:53:00",
           "grade": "ippan",
-          "weather": null,
-          "windDirection": null,
-          "windSpeed": null,
-          "waveHeight": null,
-          "temperature": null,
-          "waterTemperature": null,
+          "weather": "曇り",
+          "windDirection": "6",
+          "windSpeed": 3.0,
+          "waveHeight": 3.0,
+          "temperature": 12.0,
+          "waterTemperature": 14.0,
           "boats": [
             {
               "lane": 1,
@@ -35812,7 +35815,7 @@
             },
             {
               "combo": "1-2-4",
-              "prob": "8.3%"
+              "prob": "8.4%"
             },
             {
               "combo": "1-3-2",
@@ -35826,7 +35829,7 @@
           "exactaBets": [
             {
               "combo": "1-2",
-              "prob": "25.4%"
+              "prob": "25.6%"
             },
             {
               "combo": "1-3",
@@ -35835,8 +35838,8 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.6902738432483475,
-            "sampleSize": 4236,
+            "hitRate": 0.6903469435921643,
+            "sampleSize": 4237,
             "bucket": "60-69%"
           },
           "betConfidence": {
@@ -35853,7 +35856,7 @@
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率69.0%(n=4236) / 2連単25-29%帯の実績的中率34.2%(n=2214) / 3連単5-9%帯の実績的中率10.5%(n=7791) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率69.0%(n=4237) / 2連単25-29%帯の実績的中率34.2%(n=2214) / 3連単5-9%帯の実績的中率10.5%(n=7791) / 荒れ水面のため1段階格下げ",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -36084,8 +36087,8 @@
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.6902738432483475,
-            "sampleSize": 4236,
+            "hitRate": 0.6903469435921643,
+            "sampleSize": 4237,
             "bucket": "60-69%"
           },
           "betConfidence": {
@@ -36102,7 +36105,7 @@
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率69.0%(n=4236) / 2連単20-24%帯の実績的中率28.2%(n=3894) / 3連単5-9%帯の実績的中率10.5%(n=7791)",
+            "reason": "単勝60-69%帯の実績的中率69.0%(n=4237) / 2連単20-24%帯の実績的中率28.2%(n=3894) / 3連単5-9%帯の実績的中率10.5%(n=7791)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -42426,34 +42429,34 @@
   "course_stats_by_stadium": {
     "20": {
       "1": {
-        "win_rate": 0.6,
+        "win_rate": 0.601,
         "is_fallback": false,
-        "sample_size": 618
+        "sample_size": 619
       },
       "2": {
         "win_rate": 0.155,
         "is_fallback": false,
-        "sample_size": 618
+        "sample_size": 619
       },
       "3": {
         "win_rate": 0.097,
         "is_fallback": false,
-        "sample_size": 618
+        "sample_size": 619
       },
       "4": {
         "win_rate": 0.086,
         "is_fallback": false,
-        "sample_size": 618
+        "sample_size": 619
       },
       "5": {
         "win_rate": 0.044,
         "is_fallback": false,
-        "sample_size": 618
+        "sample_size": 619
       },
       "6": {
         "win_rate": 0.018,
         "is_fallback": false,
-        "sample_size": 612
+        "sample_size": 613
       }
     }
   }
