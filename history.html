@@ -422,7 +422,7 @@
   }
   .tier-row{
     display:grid;
-    grid-template-columns:44px 1fr 1fr 1fr 1fr;
+    grid-template-columns:34px 0.8fr 1fr 1fr 1fr 1fr;
     align-items:center;
     gap:4px;
     padding:8px 12px;
@@ -624,16 +624,17 @@ function renderTierBreakdown(races){
         <div>${s.evaluated}</div>
         <div>${fmtPct(s.winHitRate)}</div>
         <div>${fmtPct(s.betHitRate)}</div>
+        <div>${fmtPct(s.betHitRateAll)}</div>
         <div class="tier-recovery ${rec !== null && rec >= 1 ? "plus" : ""}">${fmtPct(rec)}</div>
       </div>`;
   }).join("");
   wrap.innerHTML = `
     <div class="tier-breakdown-title">信頼度(A〜D)別の内訳</div>
     <div class="tier-row head">
-      <div>判定</div><div>レース数</div><div>◎単勝</div><div>本命3連単</div><div>回収率</div>
+      <div>判定</div><div>レース</div><div>◎単勝</div><div>本命<br>3連単</div><div>推奨<br>3連単</div><div>回収率</div>
     </div>
     ${rows}
-    <div class="tier-note">回収率は本命3連単を1点100円ずつ買った場合。判定は締切前に実際に表示していたもの(「－」は判定の記録が無いレース)。レース数が少ない区分は数字がブレやすいので注意。</div>
+    <div class="tier-note">推奨3連単は候補4点のどれかが的中した割合。回収率は本命3連単を1点100円ずつ買った場合。判定は締切前に実際に表示していたもの(「－」は判定の記録が無いレース)。レース数が少ない区分は数字がブレやすいので注意。</div>
   `;
 }
 
