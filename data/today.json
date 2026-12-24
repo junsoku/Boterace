@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T21:42:06.547231+09:00",
+  "generated_at": "2026-12-24T22:12:31.782018+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -35610,9 +35610,12 @@
             "reason": "単勝50-59%帯の実績的中率58.0%(n=3015) / 2連単15-19%帯の実績的中率23.1%(n=3408) / 3連単5-9%帯の実績的中率10.5%(n=7791)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "松田 真実"
+          },
+          "actualCombo": "1-3-4"
         },
         {
           "number": 10,
@@ -35867,12 +35870,12 @@
           "number": 11,
           "close": "2026-12-24 22:22:00",
           "grade": "ippan",
-          "weather": null,
-          "windDirection": null,
-          "windSpeed": null,
-          "waveHeight": null,
-          "temperature": null,
-          "waterTemperature": null,
+          "weather": "曇り",
+          "windDirection": "6",
+          "windSpeed": 3.0,
+          "waveHeight": 3.0,
+          "temperature": 12.0,
+          "waterTemperature": 14.0,
           "boats": [
             {
               "lane": 1,
@@ -36093,19 +36096,19 @@
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10537800025670646,
-            "sampleSize": 7791,
+            "hitRate": 0.10536447638603696,
+            "sampleSize": 7792,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2822290703646636,
-            "sampleSize": 3894,
+            "hitRate": 0.2821566110397946,
+            "sampleSize": 3895,
             "bucket": "20-24%"
           },
           "raceTier": {
-            "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率69.0%(n=4237) / 2連単20-24%帯の実績的中率28.2%(n=3894) / 3連単5-9%帯の実績的中率10.5%(n=7791)",
+            "tier": "C",
+            "reason": "単勝60-69%帯の実績的中率69.0%(n=4237) / 2連単20-24%帯の実績的中率28.2%(n=3895) / 3連単5-9%帯の実績的中率10.5%(n=7792) / 荒れ水面のため1段階格下げ",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -42429,34 +42432,34 @@
   "course_stats_by_stadium": {
     "20": {
       "1": {
-        "win_rate": 0.601,
+        "win_rate": 0.602,
         "is_fallback": false,
-        "sample_size": 619
+        "sample_size": 620
       },
       "2": {
         "win_rate": 0.155,
         "is_fallback": false,
-        "sample_size": 619
+        "sample_size": 620
       },
       "3": {
         "win_rate": 0.097,
         "is_fallback": false,
-        "sample_size": 619
+        "sample_size": 620
       },
       "4": {
-        "win_rate": 0.086,
+        "win_rate": 0.085,
         "is_fallback": false,
-        "sample_size": 619
+        "sample_size": 620
       },
       "5": {
         "win_rate": 0.044,
         "is_fallback": false,
-        "sample_size": 619
+        "sample_size": 620
       },
       "6": {
         "win_rate": 0.018,
         "is_fallback": false,
-        "sample_size": 613
+        "sample_size": 614
       }
     }
   }
