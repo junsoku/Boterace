@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T20:35:22.717841+09:00",
+  "generated_at": "2026-12-25T21:06:08.549779+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -9087,9 +9087,12 @@
             "reason": "単勝60-69%帯の実績的中率69.7%(n=4381) / 2連単25-29%帯の実績的中率34.6%(n=2130) / 3連単10-14%帯の実績的中率15.8%(n=3251) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 5,
+            "name": "下出 卓矢"
+          },
+          "actualCombo": "5-1-2"
         }
       ]
     },
@@ -36351,9 +36354,12 @@
             "reason": "単勝60-69%帯の実績的中率69.7%(n=4382) / 2連単15-19%帯の実績的中率23.1%(n=3482) / 3連単5-9%帯の実績的中率10.6%(n=7907) / 荒れ水面のため1段階格下げ",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "竹田 辰也"
+          },
+          "actualCombo": "1-2-3"
         }
       ]
     },
@@ -45427,38 +45433,5 @@
       ]
     }
   ],
-  "course_stats_by_stadium": {
-    "19": {
-      "1": {
-        "win_rate": 0.618,
-        "is_fallback": false,
-        "sample_size": 707
-      },
-      "2": {
-        "win_rate": 0.123,
-        "is_fallback": false,
-        "sample_size": 707
-      },
-      "3": {
-        "win_rate": 0.113,
-        "is_fallback": false,
-        "sample_size": 707
-      },
-      "4": {
-        "win_rate": 0.071,
-        "is_fallback": false,
-        "sample_size": 706
-      },
-      "5": {
-        "win_rate": 0.052,
-        "is_fallback": false,
-        "sample_size": 705
-      },
-      "6": {
-        "win_rate": 0.023,
-        "is_fallback": false,
-        "sample_size": 700
-      }
-    }
-  }
+  "course_stats_by_stadium": {}
 }
