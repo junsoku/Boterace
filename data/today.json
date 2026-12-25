@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T20:04:37.063295+09:00",
+  "generated_at": "2026-12-25T20:35:22.717841+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -8835,9 +8835,12 @@
             "reason": "単勝70-79%帯の実績的中率81.3%(n=1214) / 2連単25-29%帯の実績的中率34.6%(n=2129) / 3連単10-14%帯の実績的中率15.9%(n=3249) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "廣中 智紗衣"
+          },
+          "actualCombo": "1-2-5"
         },
         {
           "number": 12,
@@ -36096,20 +36099,23 @@
             "reason": "単勝50-59%帯の実績的中率58.6%(n=3111) / 2連単15-19%帯の実績的中率23.1%(n=3481) / 3連単5-9%帯の実績的中率10.6%(n=7906) / 荒れ水面のため1段階格下げ",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 3,
+            "name": "石原 翼"
+          },
+          "actualCombo": "3-1-2"
         },
         {
           "number": 12,
-          "close": "2026-12-25 20:35:00",
+          "close": "2026-12-25 20:45:00",
           "grade": "ippan",
-          "weather": null,
-          "windDirection": null,
-          "windSpeed": null,
-          "waveHeight": null,
-          "temperature": null,
-          "waterTemperature": null,
+          "weather": "曇り",
+          "windDirection": "1",
+          "windSpeed": 6.0,
+          "waveHeight": 6.0,
+          "temperature": 9.0,
+          "waterTemperature": 14.0,
           "boats": [
             {
               "lane": 1,
@@ -36120,7 +36126,7 @@
               "localWin": 6.58,
               "natPlace": 42.28,
               "localPlace": 48.15,
-              "exh": null,
+              "exh": 6.77,
               "motor2r": 26.72,
               "flying": 0,
               "late": 0,
@@ -36135,37 +36141,37 @@
               "localWin": 6.74,
               "natPlace": 44.22,
               "localPlace": 40.74,
-              "exh": null,
+              "exh": 6.78,
               "motor2r": 31.21,
-              "flying": 0,
-              "late": 0,
-              "mark": "▲"
-            },
-            {
-              "lane": 3,
-              "name": "守田 俊介",
-              "class": "A1",
-              "pct": 12,
-              "natWin": 7.24,
-              "localWin": 8.03,
-              "natPlace": 59.29,
-              "localPlace": 76.92,
-              "exh": null,
-              "motor2r": 26.81,
               "flying": 0,
               "late": 0,
               "mark": "○"
             },
             {
+              "lane": 3,
+              "name": "守田 俊介",
+              "class": "A1",
+              "pct": 11,
+              "natWin": 7.24,
+              "localWin": 8.03,
+              "natPlace": 59.29,
+              "localPlace": 76.92,
+              "exh": 6.86,
+              "motor2r": 26.81,
+              "flying": 0,
+              "late": 0,
+              "mark": "▲"
+            },
+            {
               "lane": 4,
               "name": "森野 正弘",
               "class": "A1",
-              "pct": 8,
+              "pct": 9,
               "natWin": 6.99,
               "localWin": 6.82,
               "natPlace": 55.3,
               "localPlace": 50.48,
-              "exh": null,
+              "exh": 6.79,
               "motor2r": 35.17,
               "flying": 0,
               "late": 0,
@@ -36180,7 +36186,7 @@
               "localWin": 0.0,
               "natPlace": 45.45,
               "localPlace": 0.0,
-              "exh": null,
+              "exh": 6.86,
               "motor2r": 24.66,
               "flying": 0,
               "late": 0,
@@ -36195,7 +36201,7 @@
               "localWin": 5.44,
               "natPlace": 46.09,
               "localPlace": 25.0,
-              "exh": null,
+              "exh": 6.81,
               "motor2r": 28.29,
               "flying": 0,
               "late": 0,
@@ -36212,26 +36218,11 @@
               "localWin": 6.58,
               "natPlace": 42.28,
               "localPlace": 48.15,
-              "exh": null,
+              "exh": 6.77,
               "motor2r": 26.72,
               "flying": 0,
               "late": 0,
               "mark": "◎"
-            },
-            {
-              "lane": 3,
-              "name": "守田 俊介",
-              "class": "A1",
-              "pct": 12,
-              "natWin": 7.24,
-              "localWin": 8.03,
-              "natPlace": 59.29,
-              "localPlace": 76.92,
-              "exh": null,
-              "motor2r": 26.81,
-              "flying": 0,
-              "late": 0,
-              "mark": "○"
             },
             {
               "lane": 2,
@@ -36242,8 +36233,23 @@
               "localWin": 6.74,
               "natPlace": 44.22,
               "localPlace": 40.74,
-              "exh": null,
+              "exh": 6.78,
               "motor2r": 31.21,
+              "flying": 0,
+              "late": 0,
+              "mark": "○"
+            },
+            {
+              "lane": 3,
+              "name": "守田 俊介",
+              "class": "A1",
+              "pct": 11,
+              "natWin": 7.24,
+              "localWin": 8.03,
+              "natPlace": 59.29,
+              "localPlace": 76.92,
+              "exh": 6.86,
+              "motor2r": 26.81,
               "flying": 0,
               "late": 0,
               "mark": "▲"
@@ -36252,12 +36258,12 @@
               "lane": 4,
               "name": "森野 正弘",
               "class": "A1",
-              "pct": 8,
+              "pct": 9,
               "natWin": 6.99,
               "localWin": 6.82,
               "natPlace": 55.3,
               "localPlace": 50.48,
-              "exh": null,
+              "exh": 6.79,
               "motor2r": 35.17,
               "flying": 0,
               "late": 0,
@@ -36272,7 +36278,7 @@
               "localWin": 0.0,
               "natPlace": 45.45,
               "localPlace": 0.0,
-              "exh": null,
+              "exh": 6.86,
               "motor2r": 24.66,
               "flying": 0,
               "late": 0,
@@ -36287,7 +36293,7 @@
               "localWin": 5.44,
               "natPlace": 46.09,
               "localPlace": 25.0,
-              "exh": null,
+              "exh": 6.81,
               "motor2r": 28.29,
               "flying": 0,
               "late": 0,
@@ -36296,53 +36302,53 @@
           ],
           "bets": [
             {
-              "combo": "1-3-2",
-              "prob": "8.5%"
+              "combo": "1-2-3",
+              "prob": "7.9%"
             },
             {
-              "combo": "1-2-3",
-              "prob": "8.0%"
+              "combo": "1-3-2",
+              "prob": "7.9%"
+            },
+            {
+              "combo": "1-2-4",
+              "prob": "6.5%"
             },
             {
               "combo": "1-3-4",
-              "prob": "6.4%"
-            },
-            {
-              "combo": "1-4-3",
-              "prob": "5.5%"
+              "prob": "6.5%"
             }
           ],
           "exactaBets": [
             {
-              "combo": "1-3",
-              "prob": "20.1%"
+              "combo": "1-2",
+              "prob": "18.8%"
             },
             {
-              "combo": "1-2",
-              "prob": "17.7%"
+              "combo": "1-3",
+              "prob": "18.8%"
             }
           ],
           "confidence": {
             "isConfident": true,
-            "hitRate": 0.696644601689112,
-            "sampleSize": 4381,
+            "hitRate": 0.6967138293016887,
+            "sampleSize": 4382,
             "bucket": "60-69%"
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.10586896028332912,
-            "sampleSize": 7906,
+            "hitRate": 0.10585557101302644,
+            "sampleSize": 7907,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.2803738317757009,
-            "sampleSize": 3959,
-            "bucket": "20-24%"
+            "hitRate": 0.2311889718552556,
+            "sampleSize": 3482,
+            "bucket": "15-19%"
           },
           "raceTier": {
-            "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率69.7%(n=4381) / 2連単20-24%帯の実績的中率28.0%(n=3959) / 3連単5-9%帯の実績的中率10.6%(n=7906)",
+            "tier": "C",
+            "reason": "単勝60-69%帯の実績的中率69.7%(n=4382) / 2連単15-19%帯の実績的中率23.1%(n=3482) / 3連単5-9%帯の実績的中率10.6%(n=7907) / 荒れ水面のため1段階格下げ",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -45422,132 +45428,36 @@
     }
   ],
   "course_stats_by_stadium": {
-    "7": {
-      "1": {
-        "win_rate": 0.62,
-        "is_fallback": false,
-        "sample_size": 634
-      },
-      "2": {
-        "win_rate": 0.103,
-        "is_fallback": false,
-        "sample_size": 634
-      },
-      "3": {
-        "win_rate": 0.131,
-        "is_fallback": false,
-        "sample_size": 634
-      },
-      "4": {
-        "win_rate": 0.082,
-        "is_fallback": false,
-        "sample_size": 634
-      },
-      "5": {
-        "win_rate": 0.052,
-        "is_fallback": false,
-        "sample_size": 634
-      },
-      "6": {
-        "win_rate": 0.013,
-        "is_fallback": false,
-        "sample_size": 626
-      }
-    },
-    "15": {
-      "1": {
-        "win_rate": 0.538,
-        "is_fallback": false,
-        "sample_size": 634
-      },
-      "2": {
-        "win_rate": 0.142,
-        "is_fallback": false,
-        "sample_size": 634
-      },
-      "3": {
-        "win_rate": 0.109,
-        "is_fallback": false,
-        "sample_size": 634
-      },
-      "4": {
-        "win_rate": 0.121,
-        "is_fallback": false,
-        "sample_size": 634
-      },
-      "5": {
-        "win_rate": 0.074,
-        "is_fallback": false,
-        "sample_size": 634
-      },
-      "6": {
-        "win_rate": 0.016,
-        "is_fallback": false,
-        "sample_size": 626
-      }
-    },
     "19": {
       "1": {
-        "win_rate": 0.619,
+        "win_rate": 0.618,
         "is_fallback": false,
-        "sample_size": 706
+        "sample_size": 707
       },
       "2": {
         "win_rate": 0.123,
         "is_fallback": false,
-        "sample_size": 706
+        "sample_size": 707
       },
       "3": {
-        "win_rate": 0.112,
+        "win_rate": 0.113,
         "is_fallback": false,
-        "sample_size": 706
+        "sample_size": 707
       },
       "4": {
         "win_rate": 0.071,
         "is_fallback": false,
-        "sample_size": 705
+        "sample_size": 706
       },
       "5": {
-        "win_rate": 0.053,
+        "win_rate": 0.052,
         "is_fallback": false,
-        "sample_size": 704
+        "sample_size": 705
       },
       "6": {
         "win_rate": 0.023,
         "is_fallback": false,
-        "sample_size": 699
-      }
-    },
-    "24": {
-      "1": {
-        "win_rate": 0.662,
-        "is_fallback": false,
-        "sample_size": 757
-      },
-      "2": {
-        "win_rate": 0.125,
-        "is_fallback": false,
-        "sample_size": 757
-      },
-      "3": {
-        "win_rate": 0.099,
-        "is_fallback": false,
-        "sample_size": 757
-      },
-      "4": {
-        "win_rate": 0.067,
-        "is_fallback": false,
-        "sample_size": 757
-      },
-      "5": {
-        "win_rate": 0.038,
-        "is_fallback": false,
-        "sample_size": 757
-      },
-      "6": {
-        "win_rate": 0.008,
-        "is_fallback": false,
-        "sample_size": 753
+        "sample_size": 700
       }
     }
   }
