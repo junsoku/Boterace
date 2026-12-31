@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T21:33:35.127009+09:00",
+  "generated_at": "2026-12-31T22:05:47.063541+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -53796,9 +53796,12 @@
             "reason": "単勝40-49%帯の実績的中率49.3%(n=1974) / 2連単10-14%帯の実績的中率19.0%(n=2797) / 3連単5-9%帯の実績的中率11.2%(n=9017)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "池田 紫乃"
+          },
+          "actualCombo": "1-2-4"
         },
         {
           "number": 10,
@@ -54051,14 +54054,14 @@
         },
         {
           "number": 11,
-          "close": "2026-12-31 22:02:00",
+          "close": "2026-12-31 22:16:00",
           "grade": "ippan",
-          "weather": null,
-          "windDirection": null,
-          "windSpeed": null,
-          "waveHeight": null,
-          "temperature": null,
-          "waterTemperature": null,
+          "weather": "曇り",
+          "windDirection": "13",
+          "windSpeed": 1.0,
+          "waveHeight": 1.0,
+          "temperature": 11.0,
+          "waterTemperature": 12.0,
           "boats": [
             {
               "lane": 1,
@@ -54279,8 +54282,8 @@
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.11231843885131389,
-            "sampleSize": 9019,
+            "hitRate": 0.11241685144124168,
+            "sampleSize": 9020,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
@@ -54291,7 +54294,7 @@
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率74.6%(n=3876) / 2連単20-24%帯の実績的中率31.6%(n=3731) / 3連単5-9%帯の実績的中率11.2%(n=9019) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率74.6%(n=3876) / 2連単20-24%帯の実績的中率31.6%(n=3731) / 3連単5-9%帯の実績的中率11.2%(n=9020) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -54534,13 +54537,13 @@
           },
           "exactaConfidence": {
             "isConfident": false,
-            "hitRate": 0.18984626385412942,
-            "sampleSize": 2797,
+            "hitRate": 0.19013581129378126,
+            "sampleSize": 2798,
             "bucket": "10-14%"
           },
           "raceTier": {
             "tier": "D",
-            "reason": "単勝30-39%帯の実績的中率48.5%(n=2411) / 2連単10-14%帯の実績的中率19.0%(n=2797) / 3連単0-4%帯の実績的中率6.2%(n=3167)",
+            "reason": "単勝30-39%帯の実績的中率48.5%(n=2411) / 2連単10-14%帯の実績的中率19.0%(n=2798) / 3連単0-4%帯の実績的中率6.2%(n=3167)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -54555,32 +54558,32 @@
       "1": {
         "win_rate": 0.658,
         "is_fallback": false,
-        "sample_size": 813
+        "sample_size": 814
       },
       "2": {
         "win_rate": 0.128,
         "is_fallback": false,
-        "sample_size": 813
+        "sample_size": 814
       },
       "3": {
         "win_rate": 0.102,
         "is_fallback": false,
-        "sample_size": 813
+        "sample_size": 814
       },
       "4": {
         "win_rate": 0.064,
         "is_fallback": false,
-        "sample_size": 813
+        "sample_size": 814
       },
       "5": {
         "win_rate": 0.039,
         "is_fallback": false,
-        "sample_size": 813
+        "sample_size": 814
       },
       "6": {
         "win_rate": 0.009,
         "is_fallback": false,
-        "sample_size": 808
+        "sample_size": 809
       }
     }
   }
