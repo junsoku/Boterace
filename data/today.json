@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T21:06:40.081589+09:00",
+  "generated_at": "2027-01-01T21:38:35.498897+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -44343,9 +44343,12 @@
             "reason": "単勝20-29%帯の実績的中率38.8%(n=1454) / 2連単5-9%帯の実績的中率13.9%(n=1605) / 3連単0-4%帯の実績的中率6.4%(n=3491)",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "川上 清人"
+          },
+          "actualCombo": "1-2-3"
         },
         {
           "number": 9,
@@ -44600,12 +44603,12 @@
           "number": 10,
           "close": "2027-01-01 21:51:00",
           "grade": "ippan",
-          "weather": null,
-          "windDirection": null,
-          "windSpeed": null,
-          "waveHeight": null,
-          "temperature": null,
-          "waterTemperature": null,
+          "weather": "曇り",
+          "windDirection": "9",
+          "windSpeed": 7.0,
+          "waveHeight": 6.0,
+          "temperature": 5.0,
+          "waterTemperature": 12.0,
           "boats": [
             {
               "lane": 1,
@@ -44793,7 +44796,7 @@
           "bets": [
             {
               "combo": "1-3-4",
-              "prob": "6.7%"
+              "prob": "6.8%"
             },
             {
               "combo": "1-4-3",
@@ -44826,8 +44829,8 @@
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.11626888548281147,
-            "sampleSize": 9134,
+            "hitRate": 0.11625615763546798,
+            "sampleSize": 9135,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
@@ -44838,7 +44841,7 @@
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率75.7%(n=3195) / 2連単15-19%帯の実績的中率24.9%(n=5094) / 3連単5-9%帯の実績的中率11.6%(n=9134) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率75.7%(n=3195) / 2連単15-19%帯の実績的中率24.9%(n=5094) / 3連単5-9%帯の実績的中率11.6%(n=9135) / 荒れ水面のため1段階格下げ",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -45324,8 +45327,8 @@
           },
           "betConfidence": {
             "isConfident": true,
-            "hitRate": 0.11626888548281147,
-            "sampleSize": 9134,
+            "hitRate": 0.11625615763546798,
+            "sampleSize": 9135,
             "bucket": "5-9%"
           },
           "exactaConfidence": {
@@ -45336,7 +45339,7 @@
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率75.7%(n=3195) / 2連単20-24%帯の実績的中率32.6%(n=3378) / 3連単5-9%帯の実績的中率11.6%(n=9134) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率75.7%(n=3195) / 2連単20-24%帯の実績的中率32.6%(n=3378) / 3連単5-9%帯の実績的中率11.6%(n=9135) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -45349,34 +45352,34 @@
   "course_stats_by_stadium": {
     "24": {
       "1": {
-        "win_rate": 0.66,
+        "win_rate": 0.661,
         "is_fallback": false,
-        "sample_size": 824
+        "sample_size": 825
       },
       "2": {
         "win_rate": 0.126,
         "is_fallback": false,
-        "sample_size": 824
+        "sample_size": 825
       },
       "3": {
         "win_rate": 0.101,
         "is_fallback": false,
-        "sample_size": 824
+        "sample_size": 825
       },
       "4": {
-        "win_rate": 0.066,
+        "win_rate": 0.065,
         "is_fallback": false,
-        "sample_size": 824
+        "sample_size": 825
       },
       "5": {
         "win_rate": 0.039,
         "is_fallback": false,
-        "sample_size": 824
+        "sample_size": 825
       },
       "6": {
         "win_rate": 0.009,
         "is_fallback": false,
-        "sample_size": 818
+        "sample_size": 819
       }
     }
   }
