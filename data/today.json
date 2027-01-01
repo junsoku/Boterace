@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T21:38:35.498897+09:00",
+  "generated_at": "2027-01-01T22:09:05.854837+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -44595,9 +44595,12 @@
             "reason": "単勝30-39%帯の実績的中率47.6%(n=2327) / 2連単10-14%帯の実績的中率19.7%(n=2913) / 3連単5-9%帯の実績的中率11.6%(n=9134) / 荒れ水面のため1段階格下げ",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "仁科 さやか"
+          },
+          "actualCombo": "1-2-5"
         },
         {
           "number": 10,
@@ -44852,12 +44855,12 @@
           "number": 11,
           "close": "2027-01-01 22:16:00",
           "grade": "ippan",
-          "weather": null,
-          "windDirection": null,
-          "windSpeed": null,
-          "waveHeight": null,
-          "temperature": null,
-          "waterTemperature": null,
+          "weather": "雪",
+          "windDirection": "9",
+          "windSpeed": 7.0,
+          "waveHeight": 6.0,
+          "temperature": 5.0,
+          "waterTemperature": 12.0,
           "boats": [
             {
               "lane": 1,
@@ -45090,7 +45093,7 @@
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率75.7%(n=3195) / 2連単20-24%帯の実績的中率32.6%(n=3378) / 3連単10-14%帯の実績的中率19.8%(n=1184) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率75.7%(n=3195) / 2連単20-24%帯の実績的中率32.6%(n=3378) / 3連単10-14%帯の実績的中率19.8%(n=1184) / 荒れ水面のため1段階格下げ",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -45354,32 +45357,32 @@
       "1": {
         "win_rate": 0.661,
         "is_fallback": false,
-        "sample_size": 825
+        "sample_size": 826
       },
       "2": {
         "win_rate": 0.126,
         "is_fallback": false,
-        "sample_size": 825
+        "sample_size": 826
       },
       "3": {
-        "win_rate": 0.101,
+        "win_rate": 0.1,
         "is_fallback": false,
-        "sample_size": 825
+        "sample_size": 826
       },
       "4": {
         "win_rate": 0.065,
         "is_fallback": false,
-        "sample_size": 825
+        "sample_size": 826
       },
       "5": {
         "win_rate": 0.039,
         "is_fallback": false,
-        "sample_size": 825
+        "sample_size": 826
       },
       "6": {
         "win_rate": 0.009,
         "is_fallback": false,
-        "sample_size": 819
+        "sample_size": 820
       }
     }
   }
