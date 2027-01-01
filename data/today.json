@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T22:09:05.854837+09:00",
+  "generated_at": "2027-01-01T22:41:08.155116+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -44847,9 +44847,12 @@
             "reason": "単勝60-69%帯の実績的中率75.7%(n=3195) / 2連単15-19%帯の実績的中率24.9%(n=5094) / 3連単5-9%帯の実績的中率11.6%(n=9135) / 荒れ水面のため1段階格下げ",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "山口 裕二"
+          },
+          "actualCombo": "1-4-2"
         },
         {
           "number": 11,
@@ -45096,9 +45099,12 @@
             "reason": "単勝60-69%帯の実績的中率75.7%(n=3195) / 2連単20-24%帯の実績的中率32.6%(n=3378) / 3連単10-14%帯の実績的中率19.8%(n=1184) / 荒れ水面のため1段階格下げ",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "桑原 悠"
+          },
+          "actualCombo": "1-2-4"
         },
         {
           "number": 12,
@@ -45352,38 +45358,5 @@
       ]
     }
   ],
-  "course_stats_by_stadium": {
-    "24": {
-      "1": {
-        "win_rate": 0.661,
-        "is_fallback": false,
-        "sample_size": 826
-      },
-      "2": {
-        "win_rate": 0.126,
-        "is_fallback": false,
-        "sample_size": 826
-      },
-      "3": {
-        "win_rate": 0.1,
-        "is_fallback": false,
-        "sample_size": 826
-      },
-      "4": {
-        "win_rate": 0.065,
-        "is_fallback": false,
-        "sample_size": 826
-      },
-      "5": {
-        "win_rate": 0.039,
-        "is_fallback": false,
-        "sample_size": 826
-      },
-      "6": {
-        "win_rate": 0.009,
-        "is_fallback": false,
-        "sample_size": 820
-      }
-    }
-  }
+  "course_stats_by_stadium": {}
 }
