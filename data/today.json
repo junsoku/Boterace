@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02T21:48:49.563122+09:00",
+  "generated_at": "2027-01-02T22:20:00.101187+09:00",
   "using_ml_model": true,
   "stadiums": [
     {
@@ -50699,9 +50699,12 @@
             "reason": "単勝70-79%帯の実績的中率78.9%(n=1926) / 2連単35-39%帯の実績的中率47.6%(n=208) / 3連単15-19%帯の実績的中率23.8%(n=496) / 荒れ水面のため1段階格下げ",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "中村 晃朋"
+          },
+          "actualCombo": "1-2-3"
         },
         {
           "number": 10,
@@ -50948,9 +50951,12 @@
             "reason": "単勝50-59%帯の実績的中率58.0%(n=2828) / 2連単20-24%帯の実績的中率27.8%(n=3869) / 3連単10-14%帯の実績的中率14.9%(n=3747) / 荒れ水面のため1段階格下げ",
             "basis": "calibration"
           },
-          "isFinished": false,
-          "actualWinner": null,
-          "actualCombo": null
+          "isFinished": true,
+          "actualWinner": {
+            "lane": 1,
+            "name": "大久保 信一郎"
+          },
+          "actualCombo": "1-4-2"
         },
         {
           "number": 11,
@@ -51205,12 +51211,12 @@
           "number": 12,
           "close": "2027-01-02 22:41:00",
           "grade": "ippan",
-          "weather": null,
-          "windDirection": null,
-          "windSpeed": null,
-          "waveHeight": null,
-          "temperature": null,
-          "waterTemperature": null,
+          "weather": "雨",
+          "windDirection": "9",
+          "windSpeed": 9.0,
+          "waveHeight": 8.0,
+          "temperature": 7.0,
+          "waterTemperature": 11.0,
           "boats": [
             {
               "lane": 1,
@@ -51416,11 +51422,11 @@
           "exactaBets": [
             {
               "combo": "1-2",
-              "prob": "32.1%"
+              "prob": "32.2%"
             },
             {
               "combo": "2-1",
-              "prob": "13.5%"
+              "prob": "13.6%"
             }
           ],
           "confidence": {
@@ -51443,7 +51449,7 @@
           },
           "raceTier": {
             "tier": "B",
-            "reason": "単勝60-69%帯の実績的中率68.1%(n=4059) / 2連単30-34%帯の実績的中率38.6%(n=906) / 3連単10-14%帯の実績的中率14.9%(n=3747) / 相対評価ではAだが絶対水準を満たさないためB止まり(Aの下支え条件)",
+            "reason": "単勝60-69%帯の実績的中率68.1%(n=4059) / 2連単30-34%帯の実績的中率38.6%(n=906) / 3連単10-14%帯の実績的中率14.9%(n=3747) / 荒れ水面のため1段階格下げ",
             "basis": "calibration"
           },
           "isFinished": false,
@@ -51456,34 +51462,34 @@
   "course_stats_by_stadium": {
     "24": {
       "1": {
-        "win_rate": 0.663,
+        "win_rate": 0.664,
         "is_fallback": false,
-        "sample_size": 837
+        "sample_size": 839
       },
       "2": {
         "win_rate": 0.124,
         "is_fallback": false,
-        "sample_size": 837
+        "sample_size": 839
       },
       "3": {
         "win_rate": 0.1,
         "is_fallback": false,
-        "sample_size": 837
+        "sample_size": 839
       },
       "4": {
         "win_rate": 0.066,
         "is_fallback": false,
-        "sample_size": 837
+        "sample_size": 839
       },
       "5": {
         "win_rate": 0.038,
         "is_fallback": false,
-        "sample_size": 837
+        "sample_size": 839
       },
       "6": {
         "win_rate": 0.008,
         "is_fallback": false,
-        "sample_size": 831
+        "sample_size": 833
       }
     }
   }
